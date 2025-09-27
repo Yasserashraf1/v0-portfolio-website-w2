@@ -22,7 +22,11 @@ export const metadata: Metadata = {
     "Professional portfolio of Yasser Ashraf, a Flutter developer and Data Science student passionate about creating intelligent mobile applications.",
   generator: "v0.app",
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.ico", sizes: "16x16", type: "image/x-icon" },
+      { url: "/favicon.ico", sizes: "32x32", type: "image/x-icon" },
+    ],
     shortcut: "/favicon.ico",
     apple: "/favicon.ico",
   },
@@ -35,6 +39,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="shortcut icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" href="/favicon.ico" />
+      </head>
       <body className={`font-sans ${playfairDisplay.variable} ${sourceSans.variable}`}>
         <Suspense fallback={null}>{children}</Suspense>
       </body>
