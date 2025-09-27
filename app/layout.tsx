@@ -22,6 +22,11 @@ export const metadata: Metadata = {
   description:
     "Professional portfolio of Yasser Ashraf, a Flutter developer and Data Science student passionate about creating intelligent mobile applications.",
   generator: "v0.app",
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
 }
 
 export default function RootLayout({

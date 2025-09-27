@@ -102,7 +102,11 @@ export default function Portfolio() {
               className="text-lg px-8 bg-transparent hover:scale-105 transition-transform duration-200"
               asChild
             >
-              <a href="/Yasser_Ashraf_CV.pdf" download="Yasser_Ashraf_CV.pdf">
+              <a
+                href="https://drive.google.com/file/d/1xPG8d06Aad2esDRQ0zuRkwV1lpd6tKMR/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <Download className="mr-2 h-5 w-5" />
                 Download CV
               </a>
