@@ -488,6 +488,51 @@ export default function Portfolio() {
               <CardHeader>
                 <div className="flex justify-between items-start">
                   <div>
+                    <CardTitle className="text-xl mb-2">Notes App – Flutter & PHP</CardTitle>
+                    <CardDescription>Flutter + PHP/MySQL | Sep 2025</CardDescription>
+                  </div>
+                  <Image src="/notes-app.png" alt="Notes App" width={60} height={60} className="rounded-lg" />
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground mb-4">
+                  Full-stack notes application with secure authentication, user profiles, and file uploads. Features
+                  multi-language support, dark/light mode, favorites system, and real-time sync with modern responsive
+                  UI/UX.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <Badge>Flutter</Badge>
+                  <Badge>PHP</Badge>
+                  <Badge>MySQL</Badge>
+                  <Badge>Authentication</Badge>
+                  <Badge>Multi-language</Badge>
+                  <Badge>Real-time</Badge>
+                </div>
+                <div className="flex gap-2">
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://github.com/Yasserashraf1/Notes-App" target="_blank" rel="noopener noreferrer">
+                      <Github className="mr-2 h-4 w-4" />
+                      Code
+                    </a>
+                  </Button>
+                  <Button size="sm" variant="outline" asChild>
+                    <a
+                      href="https://www.notion.so/Notes-App-Flutter-PHP-269a69d3cbe680a6ae77c49d29b77486?source=copy_link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <ExternalLink className="mr-2 h-4 w-4" />
+                      Demo
+                    </a>
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
+              <CardHeader>
+                <div className="flex justify-between items-start">
+                  <div>
                     <CardTitle className="text-xl mb-2">Nomly - Recipe Application</CardTitle>
                     <CardDescription>Android Kotlin | Jul 2025</CardDescription>
                   </div>
@@ -521,54 +566,6 @@ export default function Portfolio() {
                   <Button size="sm" variant="outline" asChild>
                     <a
                       href="https://www.notion.so/Nomly-Recipe-Application-269a69d3cbe6807a9c48d37df109692e?source=copy_link"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <ExternalLink className="mr-2 h-4 w-4" />
-                      Demo
-                    </a>
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
-              <CardHeader>
-                <div className="flex justify-between items-start">
-                  <div>
-                    <CardTitle className="text-xl mb-2">Flutter Notes App</CardTitle>
-                    <CardDescription>Flutter & SQLite | May 2025</CardDescription>
-                  </div>
-                  <Image
-                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ChatGPT%20Image%20Sep%207%2C%202025%2C%2012_31_16%20AM-RZHayFdoIp515IEJM55HbIjfC4NNRA.png"
-                    alt="Flutter Notes App"
-                    width={60}
-                    height={60}
-                    className="rounded-lg"
-                  />
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">
-                  Developed modern notes app with SQLite database integration. Implemented full CRUD operations with
-                  color-coded notes system.
-                </p>
-                <div className="flex flex-wrap gap-2 mb-4">
-                  <Badge>Flutter</Badge>
-                  <Badge>SQLite</Badge>
-                  <Badge>Material Design</Badge>
-                  <Badge>CRUD</Badge>
-                </div>
-                <div className="flex gap-2">
-                  <Button size="sm" variant="outline" asChild>
-                    <a href="https://github.com/Yasserashraf1/NoteApp" target="_blank" rel="noopener noreferrer">
-                      <Github className="mr-2 h-4 w-4" />
-                      Code
-                    </a>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <a
-                      href="https://www.notion.so/Flutter-Notes-App-269a69d3cbe68029a23cc8c536bc5e20?source=copy_link"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
