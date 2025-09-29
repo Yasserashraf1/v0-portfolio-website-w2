@@ -5,6 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download } from "lucide-react"
 import Image from "next/image"
+import { ThemeToggle } from "@/components/theme-toggle"
 
 export default function Portfolio() {
   const scrollToSection = (sectionId: string) => {
@@ -26,43 +27,48 @@ export default function Portfolio() {
             <h1 className="text-2xl font-bold text-primary animate-in fade-in slide-in-from-left-4 duration-700">
               Yasser Ashraf
             </h1>
-            <div className="hidden md:flex space-x-6 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
-              <button
-                onClick={() => scrollToSection("about")}
-                className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
-              >
-                About
-              </button>
-              <button
-                onClick={() => scrollToSection("skills")}
-                className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
-              >
-                Skills
-              </button>
-              <button
-                onClick={() => scrollToSection("what-sets-me-apart")}
-                className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
-              >
-                Why Me
-              </button>
-              <button
-                onClick={() => scrollToSection("projects")}
-                className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
-              >
-                Projects
-              </button>
-              <button
-                onClick={() => scrollToSection("experience")}
-                className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
-              >
-                Experience
-              </button>
-              <button
-                onClick={() => scrollToSection("contact")}
-                className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
-              >
-                Contact
-              </button>
+            <div className="flex items-center space-x-6">
+              <div className="hidden md:flex space-x-6 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
+                <button
+                  onClick={() => scrollToSection("about")}
+                  className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
+                >
+                  About
+                </button>
+                <button
+                  onClick={() => scrollToSection("skills")}
+                  className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
+                >
+                  Skills
+                </button>
+                <button
+                  onClick={() => scrollToSection("what-sets-me-apart")}
+                  className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
+                >
+                  Why Me
+                </button>
+                <button
+                  onClick={() => scrollToSection("projects")}
+                  className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
+                >
+                  Projects
+                </button>
+                <button
+                  onClick={() => scrollToSection("experience")}
+                  className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
+                >
+                  Experience
+                </button>
+                <button
+                  onClick={() => scrollToSection("contact")}
+                  className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
+                >
+                  Contact
+                </button>
+              </div>
+              <div className="animate-in fade-in slide-in-from-right-4 duration-700 delay-300">
+                <ThemeToggle />
+              </div>
             </div>
           </div>
         </div>
