@@ -798,7 +798,7 @@ export default function Portfolio() {
                     </a>
                   </Button>
                   <Button variant="outline" asChild>
-                    <a href="https://github.com/yasserashraf" target="_blank" rel="noopener noreferrer">
+                    <a href="https://github.com/Yasserashraf1" target="_blank" rel="noopener noreferrer">
                       <Github className="mr-2 h-4 w-4" />
                       GitHub
                     </a>
@@ -810,7 +810,11 @@ export default function Portfolio() {
                     </a>
                   </Button>
                   <Button variant="outline" asChild>
-                    <a href="https://wa.me/201003640081" target="_blank" rel="noopener noreferrer">
+                    <a
+                      href="https://wa.me/201003640081?text=Hello%20Eng.Yasser%20I%20saw%20your%20portfolio%20and%20want%20to%20connect%20with%20you"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       <Phone className="mr-2 h-4 w-4" />
                       WhatsApp
                     </a>
