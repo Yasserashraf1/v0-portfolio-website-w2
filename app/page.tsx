@@ -517,7 +517,7 @@ export default function Portfolio() {
                   </Button>
                   <Button size="sm" variant="outline" asChild>
                     <a
-                      href="https://www.notion.so/Notes-App-Flutter-PHP-269a69d3cbe680a6ae77c49d29b77486?source=copy_link"
+                      href="https://www.notion.so/269a69d3cbe68029a23cc8c536bc5e20?pvs=25"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
