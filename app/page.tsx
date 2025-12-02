@@ -110,7 +110,7 @@ export default function Portfolio() {
               asChild
             >
               <a
-                href="https://drive.google.com/file/d/1xPG8d06Aad2esDRQ0zuRkwV1lpd6tKMR/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1I3MZ4udBxtIFtXGNpo8yv3isAl8oRqde/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
               >
