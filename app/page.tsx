@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge"
 import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download } from "lucide-react"
 import Image from "next/image"
 import { ThemeToggle } from "@/components/theme-toggle"
+import { CertificatesCarousel } from "@/components/certificates-carousel"
 
 export default function Portfolio() {
   const scrollToSection = (sectionId: string) => {
@@ -80,7 +81,7 @@ export default function Portfolio() {
           <div className="mb-8">
             <div className="relative inline-block">
               <Image
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/photo_2025-09-04_23-11-36.jpg-WIP2Y9RKzyhZMCSuLmSxUYrfl6oMCl.jpeg"
+                src="/images/photo-2025-09-04-23-11-36.jpeg"
                 alt="Yasser Ashraf"
                 width={200}
                 height={200}
@@ -139,7 +140,7 @@ export default function Portfolio() {
                       <strong className="text-primary">Mobile App Enthusiast</strong> with hands-on experience in
                       building cross-platform applications using Flutter, Dart, and Firebase. Currently pursuing my
                       <strong className="text-primary"> 4th-Year Data Science degree</strong> at Alexandria University
-                      (CGPA: 3.57/4).
+                      (CGPA: 3.6/4).
                     </p>
                   </div>
 
@@ -172,7 +173,7 @@ export default function Portfolio() {
                     <div className="text-sm text-muted-foreground">Mobile App Certifications & Internships</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1100">
-                    <div className="text-2xl font-bold text-primary">3.57</div>
+                    <div className="text-2xl font-bold text-primary">3.6</div>
                     <div className="text-sm text-muted-foreground">CGPA</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1200">
@@ -480,6 +481,8 @@ export default function Portfolio() {
               </CardContent>
             </Card>
           </div>
+
+          <CertificatesCarousel />
         </div>
       </section>
 
@@ -491,6 +494,63 @@ export default function Portfolio() {
           </h2>
           <div className="grid md:grid-cols-2 gap-8">
             <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-4 duration-700 delay-100">
+              <CardHeader>
+                <div className="flex justify-between items-start">
+                  <div>
+                    <CardTitle className="text-xl mb-2">Naseej – Egyptian Handmade Carpets</CardTitle>
+                    <CardDescription>Flutter + PHP/MySQL | Dec 2025</CardDescription>
+                  </div>
+                  <Image
+                    src="/naseej-e-commerce-platform.jpg"
+                    alt="Naseej App"
+                    width={60}
+                    height={60}
+                    className="rounded-lg"
+                  />
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground mb-4">
+                  Full-stack multi-app e-commerce ecosystem for Egyptian handmade carpets. Features customer app, admin
+                  panel, secure JWT authentication, role-based access, real-time updates, and 100+ API endpoints with
+                  advanced product management and order processing.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <Badge>Flutter</Badge>
+                  <Badge>PHP</Badge>
+                  <Badge>MySQL</Badge>
+                  <Badge>E-Commerce</Badge>
+                  <Badge>JWT Auth</Badge>
+                  <Badge>RESTful API</Badge>
+                </div>
+                <div className="flex gap-2">
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://github.com/naseej-egypt" target="_blank" rel="noopener noreferrer">
+                      <Github className="mr-2 h-4 w-4" />
+                      Code
+                    </a>
+                  </Button>
+                  <Button size="sm" variant="outline" asChild>
+                    <a
+                      href="https://www.notion.so/Flutter-Notes-App-269a69d3cbe68029a23cc8c536bc5e20?source=copy_link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <ExternalLink className="mr-2 h-4 w-4" />
+                      Demo
+                    </a>
+                  </Button>
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://yasser-ashraf.itch.io/naseej" target="_blank" rel="noopener noreferrer">
+                      <Download className="mr-2 h-4 w-4" />
+                      Download
+                    </a>
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
               <CardHeader>
                 <div className="flex justify-between items-start">
                   <div>
@@ -531,11 +591,17 @@ export default function Portfolio() {
                       Demo
                     </a>
                   </Button>
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://yasser-ashraf.itch.io/notes-app" target="_blank" rel="noopener noreferrer">
+                      <Download className="mr-2 h-4 w-4" />
+                      Download
+                    </a>
+                  </Button>
                 </div>
               </CardContent>
             </Card>
 
-            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
+            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
               <CardHeader>
                 <div className="flex justify-between items-start">
                   <div>
@@ -543,7 +609,7 @@ export default function Portfolio() {
                     <CardDescription>Android Kotlin | Jul 2025</CardDescription>
                   </div>
                   <Image
-                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Sep%207%2C%202025%2C%2012_48_12%20AM-4eAVLEve8essfE0W7Acz1r5VJghZIw.png"
+                    src="/images/sep-207-2c-202025-2c-2012-48-12-20am.png"
                     alt="Nomly App"
                     width={60}
                     height={60}
@@ -583,58 +649,6 @@ export default function Portfolio() {
               </CardContent>
             </Card>
 
-            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
-              <CardHeader>
-                <div className="flex justify-between items-start">
-                  <div>
-                    <CardTitle className="text-xl mb-2">CampusConnect - University Student App</CardTitle>
-                    <CardDescription>Flutter & Firebase | Aug 2025</CardDescription>
-                  </div>
-                  <Image
-                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20250906_203727.jpg-w5YvsAOAQPO6kY88MjTE9iHL9xdRlx.jpeg"
-                    alt="CampusConnect App"
-                    width={60}
-                    height={60}
-                    className="rounded-lg"
-                  />
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">
-                  Built comprehensive student networking app using Flutter + Firebase. Features student groups, posts,
-                  authentication, and real-time notifications.
-                </p>
-                <div className="flex flex-wrap gap-2 mb-4">
-                  <Badge>Flutter</Badge>
-                  <Badge>Firebase</Badge>
-                  <Badge>Provider</Badge>
-                  <Badge>Real-time</Badge>
-                </div>
-                <div className="flex gap-2">
-                  <Button size="sm" variant="outline" asChild>
-                    <a
-                      href="https://github.com/Yasserashraf1/CampusConnect-University-Student-App"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <Github className="mr-2 h-4 w-4" />
-                      Code
-                    </a>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <a
-                      href="https://www.notion.so/CampusConnect-University-Student-App-269a69d3cbe6800ca301ecbbcf0ef38b?source=copy_link"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <ExternalLink className="mr-2 h-4 w-4" />
-                      Demo
-                    </a>
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
-
             <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-400">
               <CardHeader>
                 <div className="flex justify-between items-start">
@@ -643,7 +657,7 @@ export default function Portfolio() {
                     <CardDescription>Data Science & AI | 2024</CardDescription>
                   </div>
                   <Image
-                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ChatGPT%20Image%20Sep%209%2C%202025%2C%2002_52_41%20PM-4SObIg6rlufcU3WAPlRsizJfDravIf.png"
+                    src="/images/chatgpt-20image-20sep-209-2c-202025-2c-2002-52-41-20pm.png"
                     alt="HR Management System"
                     width={60}
                     height={60}
