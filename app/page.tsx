@@ -217,6 +217,12 @@ export default function Portfolio() {
                   </Badge>
                   <Badge
                     variant="secondary"
+                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-300"
+                  >
+                    Php
+                  </Badge>
+                  <Badge
+                    variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-400"
                   >
                     Android
