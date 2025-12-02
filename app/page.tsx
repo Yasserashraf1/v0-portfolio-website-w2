@@ -90,11 +90,11 @@ export default function Portfolio() {
             </div>
           </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-6 text-balance animate-in fade-in slide-in-from-bottom-4 duration-1000">
-            Hi, I'm <span className="text-primary">Yasser Ashraf</span> 👋
+            Hi, I'm <span className="text-primary">Yasser Ashraf</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto text-pretty animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200">
-            Mobile App Developer who turns ideas into production-ready mobile apps with Flutter 📱 | Senior Data Science
-            student passionate about AI & ML 🚀
+            Mobile App Developer who turns ideas into production-ready mobile apps with Flutter | Senior Data Science
+            student passionate about AI & ML
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-500">
             <Button size="lg" className="text-lg px-8 hover:scale-105 transition-transform duration-200" asChild>
