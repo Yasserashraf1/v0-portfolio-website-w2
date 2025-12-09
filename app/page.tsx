@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download } from "lucide-react"
+import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download, MessageCircle } from "lucide-react"
 import Image from "next/image"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { CertificatesCarousel } from "@/components/certificates-carousel"
@@ -506,13 +506,7 @@ export default function Portfolio() {
                     <CardTitle className="text-xl mb-2">Naseej – Egyptian Handmade Carpets</CardTitle>
                     <CardDescription>Flutter + PHP/MySQL | Dec 2025</CardDescription>
                   </div>
-                  <Image
-                    src="/naseej-e-commerce-platform.jpg"
-                    alt="Naseej App"
-                    width={60}
-                    height={60}
-                    className="rounded-lg"
-                  />
+                  <Image src="./naseej-logo.png" alt="Naseej App" width={60} height={60} className="rounded-lg" />
                 </div>
               </CardHeader>
               <CardContent>
@@ -538,7 +532,7 @@ export default function Portfolio() {
                   </Button>
                   <Button size="sm" variant="outline" asChild>
                     <a
-                      href="https://www.notion.so/Flutter-Notes-App-269a69d3cbe68029a23cc8c536bc5e20?source=copy_link"
+                      href="https://www.notion.so/Naseej-Egyptian-Handmade-Carpets-E-Commerce-Platform-2bda69d3cbe680cfaf5fc8220ea12bde?source=copy_link"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
@@ -835,7 +829,7 @@ export default function Portfolio() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      <Phone className="mr-2 h-4 w-4" />
+                      <MessageCircle className="mr-2 h-4 w-4" />
                       WhatsApp
                     </a>
                   </Button>
