@@ -109,9 +109,8 @@ export default function Portfolio() {
               asChild
             >
               <a
-                href="https://drive.google.com/file/d/1I3MZ4udBxtIFtXGNpo8yv3isAl8oRqde/view?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/Yasser-Ashraf-Flutter-Developer.pdf"
+                download="Yasser-Ashraf-Flutter-Developer.pdf"
               >
                 <Download className="mr-2 h-5 w-5" />
                 Download CV
@@ -732,37 +731,7 @@ export default function Portfolio() {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
-              <CardHeader>
-                <CardTitle>Mobile App Developer Trainee</CardTitle>
-                <CardDescription>Ministry of Communications and Information Technology (MCIT) - DEPI</CardDescription>
-                <p className="text-sm text-muted-foreground">Nov 2024 - May 2025 | Alexandria, Egypt</p>
-              </CardHeader>
-              <CardContent>
-                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Completed comprehensive hands-on training covering Dart, Flutter, Kotlin, Firebase integration, and Android security</li>
-                  <li>Built cross-platform applications with responsive UI/UX design and solid performance optimization</li>
-                  <li>Mastered version control with Git & GitHub and best practices for collaborative development</li>
-                  <li>Participated in real-world projects simulating industry environments and professional development workflows</li>
-                </ul>
-              </CardContent>
-            </Card>
 
-            <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-right-4 duration-700 delay-400">
-              <CardHeader>
-                <CardTitle>Data Analytics Trainee</CardTitle>
-                <CardDescription>Digital Egypt Pioneers Initiative (DEPI) - Round I</CardDescription>
-                <p className="text-sm text-muted-foreground">Apr 2024 - Sep 2024 | Alexandria, Egypt</p>
-              </CardHeader>
-              <CardContent>
-                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Completed 20 technical tasks covering data preparation, analysis, visualization using Python and R</li>
-                  <li>Gained expertise in SQL querying, machine learning fundamentals, and data governance best practices</li>
-                  <li>Developed advanced data visualization skills using Tableau, ggplot2, and Google Colab/Jupyter Notebook</li>
-                  <li>Collaborated on final team project delivering actionable insights from real-world datasets</li>
-                </ul>
-              </CardContent>
-            </Card>
           </div>
         </div>
       </section>
