@@ -387,18 +387,6 @@ export default function Portfolio() {
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-900"
                   >
-                    Cursor AI
-                  </Badge>
-                  <Badge
-                    variant="secondary"
-                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1000"
-                  >
-                    Codeium
-                  </Badge>
-                  <Badge
-                    variant="secondary"
-                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1000"
-                  >
                     AI Agents
                   </Badge>
                 </div>
@@ -525,6 +513,51 @@ export default function Portfolio() {
               <CardHeader>
                 <div className="flex justify-between items-start">
                   <div>
+                    <CardTitle className="text-xl mb-2">Order – Delivery & E-Commerce Platform</CardTitle>
+                    <CardDescription>Flutter + PHP/MySQL | Apr 2026</CardDescription>
+                  </div>
+                  <Image src="/launcher1.jpg" alt="Order App" width={60} height={60} className="rounded-lg" />
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground mb-4">
+                  Comprehensive delivery & e-commerce ecosystem with dedicated Customer and Admin mobile apps built with Flutter and GetX. Engineered scalable PHP/MySQL REST API handling complex regional order routing, strict access controls, and real-time FCM push notifications for seamless order fulfillment.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <Badge>Flutter</Badge>
+                  <Badge>GetX</Badge>
+                  <Badge>PHP</Badge>
+                  <Badge>MySQL</Badge>
+                  <Badge>FCM</Badge>
+                  <Badge>E-Commerce</Badge>
+                </div>
+                <div className="flex gap-2">
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://github.com/Order-gaza" target="_blank" rel="noopener noreferrer">
+                      <Github className="mr-2 h-4 w-4" />
+                      Code
+                    </a>
+                  </Button>
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://play.google.com/store/apps/details?id=com.yasser.order" target="_blank" rel="noopener noreferrer">
+                      <ExternalLink className="mr-2 h-4 w-4" />
+                      Play Store
+                    </a>
+                  </Button>
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://order-gaza.web.app/" target="_blank" rel="noopener noreferrer">
+                      <Download className="mr-2 h-4 w-4" />
+                      Web App
+                    </a>
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
+              <CardHeader>
+                <div className="flex justify-between items-start">
+                  <div>
                     <CardTitle className="text-xl mb-2">Naseej – Egyptian Handmade Carpets</CardTitle>
                     <CardDescription>Flutter + PHP/MySQL | Dec 2025</CardDescription>
                   </div>
@@ -572,7 +605,52 @@ export default function Portfolio() {
               </CardContent>
             </Card>
 
-            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
+            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
+              <CardHeader>
+                <div className="flex justify-between items-start">
+                  <div>
+                    <CardTitle className="text-xl mb-2">Smart School – Interactive Educational Platform</CardTitle>
+                    <CardDescription>Flutter + Provider + SQLite | 2025</CardDescription>
+                  </div>
+                  <Image
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/x3QhM5-MoswyVrqKiHBNVo7HMKx63oqpL4YUR.jpg"
+                    alt="Smart School"
+                    width={60}
+                    height={60}
+                    className="rounded-lg"
+                  />
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground mb-4">
+                  Comprehensive offline-first Flutter app for Egyptian secondary students with Provider state management and SQLite local storage. Features customized gamification and seamless multimedia learning experience designed to enhance educational engagement.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <Badge>Flutter</Badge>
+                  <Badge>Provider</Badge>
+                  <Badge>SQLite</Badge>
+                  <Badge>Education</Badge>
+                  <Badge>Gamification</Badge>
+                  <Badge>Offline-First</Badge>
+                </div>
+                <div className="flex gap-2">
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://github.com/Yasserashraf1/Smart-School-Interactive-Educational-Platform" target="_blank" rel="noopener noreferrer">
+                      <Github className="mr-2 h-4 w-4" />
+                      Code
+                    </a>
+                  </Button>
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://yasser-ashraf.itch.io/smart-school-interactive-educational-platform" target="_blank" rel="noopener noreferrer">
+                      <Download className="mr-2 h-4 w-4" />
+                      Download
+                    </a>
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-400">
               <CardHeader>
                 <div className="flex justify-between items-start">
                   <div>
@@ -606,112 +684,6 @@ export default function Portfolio() {
                   <Button size="sm" variant="outline" asChild>
                     <a
                       href="https://www.notion.so/269a69d3cbe68029a23cc8c536bc5e20?pvs=25"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <ExternalLink className="mr-2 h-4 w-4" />
-                      Demo
-                    </a>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <a href="https://yasser-ashraf.itch.io/notes-app" target="_blank" rel="noopener noreferrer">
-                      <Download className="mr-2 h-4 w-4" />
-                      Download
-                    </a>
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
-              <CardHeader>
-                <div className="flex justify-between items-start">
-                  <div>
-                    <CardTitle className="text-xl mb-2">Nomly - Recipe Application</CardTitle>
-                    <CardDescription>Android Kotlin | Jul 2025</CardDescription>
-                  </div>
-                  <Image
-                    src="/images/sep-207-2c-202025-2c-2012-48-12-20am.png"
-                    alt="Nomly App"
-                    width={60}
-                    height={60}
-                    className="rounded-lg"
-                  />
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">
-                  Built full-featured recipe app using Kotlin with MVVM architecture. Implemented Retrofit for API calls
-                  and Room for local database.
-                </p>
-                <div className="flex flex-wrap gap-2 mb-4">
-                  <Badge>Kotlin</Badge>
-                  <Badge>MVVM</Badge>
-                  <Badge>Retrofit</Badge>
-                  <Badge>Room</Badge>
-                </div>
-                <div className="flex gap-2">
-                  <Button size="sm" variant="outline" asChild>
-                    <a href="https://github.com/Yasserashraf1/Nomly" target="_blank" rel="noopener noreferrer">
-                      <Github className="mr-2 h-4 w-4" />
-                      Code
-                    </a>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <a
-                      href="https://www.notion.so/Nomly-Recipe-Application-269a69d3cbe6807a9c48d37df109692e?source=copy_link"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <ExternalLink className="mr-2 h-4 w-4" />
-                      Demo
-                    </a>
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-400">
-              <CardHeader>
-                <div className="flex justify-between items-start">
-                  <div>
-                    <CardTitle className="text-xl mb-2">HR Management System</CardTitle>
-                    <CardDescription>Data Science & AI | 2024</CardDescription>
-                  </div>
-                  <Image
-                    src="/images/chatgpt-20image-20sep-209-2c-202025-2c-2002-52-41-20pm.png"
-                    alt="HR Management System"
-                    width={60}
-                    height={60}
-                    className="rounded-lg"
-                  />
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">
-                  Developed HR system combining manual record management with AI-driven analytics. Implemented
-                  predictive analytics for HR decision-making.
-                </p>
-                <div className="flex flex-wrap gap-2 mb-4">
-                  <Badge>Python</Badge>
-                  <Badge>Machine Learning</Badge>
-                  <Badge>Predictive Analytics</Badge>
-                  <Badge>Data Visualization</Badge>
-                </div>
-                <div className="flex gap-2">
-                  <Button size="sm" variant="outline" asChild>
-                    <a
-                      href="https://github.com/Yasserashraf1/Yasserashraf1-HR-Management-System-FCDS-NEGEh"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <Github className="mr-2 h-4 w-4" />
-                      Code
-                    </a>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <a
-                      href="https://www.notion.so/NEGEh-HR-Management-System-269a69d3cbe680a6ae77c49d29b77486?source=copy_link"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
