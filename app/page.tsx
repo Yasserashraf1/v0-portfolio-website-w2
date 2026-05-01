@@ -585,19 +585,15 @@ export default function Portfolio() {
                     </a>
                   </Button>
                   <Button size="sm" variant="outline" asChild>
-                    <a
-                      href="https://www.notion.so/Naseej-Egyptian-Handmade-Carpets-E-Commerce-Platform-2bda69d3cbe680cfaf5fc8220ea12bde?source=copy_link"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a href="https://play.google.com/store/apps/details?id=com.yasser.naseej" target="_blank" rel="noopener noreferrer">
                       <ExternalLink className="mr-2 h-4 w-4" />
-                      Demo
+                      Play Store
                     </a>
                   </Button>
                   <Button size="sm" variant="outline" asChild>
-                    <a href="https://yasser-ashraf.itch.io/naseej" target="_blank" rel="noopener noreferrer">
+                    <a href="https://naseej-460f5.web.app/" target="_blank" rel="noopener noreferrer">
                       <Download className="mr-2 h-4 w-4" />
-                      Download
+                      Web App
                     </a>
                   </Button>
                 </div>
