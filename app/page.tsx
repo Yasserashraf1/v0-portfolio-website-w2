@@ -136,29 +136,21 @@ export default function Portfolio() {
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      I am a passionate <strong className="text-primary">Flutter Developer</strong> and{" "}
-                      <strong className="text-primary">Mobile App Enthusiast</strong> with hands-on experience in
-                      building cross-platform applications using Flutter, Dart, and Firebase. Currently pursuing my
-                      <strong className="text-primary"> 4th-Year Data Science degree</strong> at Alexandria University
-                      (CGPA: 3.6/4).
+                      <strong className="text-primary">Flutter Developer</strong> with 1+ year of experience shipping production apps to Google Play. I take projects from zero to live — <strong className="text-primary">Order</strong> (multi-platform delivery ecosystem) and <strong className="text-primary">Naseej</strong> (full-stack Egyptian carpets marketplace) are live proof.
                     </p>
                   </div>
 
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-500">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      I have successfully completed Mobile App Development training at{" "}
-                      <strong className="text-primary">Digital Egypt Pioneers Initiative (DEPI Round II)</strong>
-                      and <strong className="text-primary">ITI</strong>, where I gained practical experience in
-                      designing, developing, and deploying mobile applications with clean UI/UX and solid performance.
+                      Currently working remotely as an <strong className="text-primary">AI-Assisted Software Engineer</strong> on a large-scale marketplace in Germany, reviewing AI-generated code and enforcing security architecture on production codebases.
                     </p>
                   </div>
 
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-700">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      This combination of mobile app development and data science enables me to create apps that are not
-                      only functional but also <strong className="text-primary">intelligent and data-driven</strong>.
+                      <strong className="text-primary">Stack:</strong> Flutter · Dart · GetX · Riverpod · Firebase · PHP/MySQL · REST APIs · MVVM. Final-year Data Science student at Alexandria University (CGPA 3.6/4.0), graduating July 2026 — I build apps that are functional, secure, and intelligent.
                     </p>
                   </div>
                 </div>
@@ -255,13 +247,37 @@ export default function Portfolio() {
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-900"
                   >
-                    Provider
+                    MySQL
                   </Badge>
                   <Badge
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1000"
                   >
-                    BLoC
+                    Sqflite
+                  </Badge>
+                  <Badge
+                    variant="secondary"
+                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1000"
+                  >
+                    Hive
+                  </Badge>
+                  <Badge
+                    variant="secondary"
+                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1100"
+                  >
+                    MVVM
+                  </Badge>
+                  <Badge
+                    variant="secondary"
+                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1100"
+                  >
+                    Riverpod
+                  </Badge>
+                  <Badge
+                    variant="secondary"
+                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1100"
+                  >
+                    GetX
                   </Badge>
                 </div>
               </CardContent>
@@ -371,13 +387,19 @@ export default function Portfolio() {
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-900"
                   >
-                    Docker
+                    Cursor AI
                   </Badge>
                   <Badge
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1000"
                   >
-                    Google Cloud
+                    Codeium
+                  </Badge>
+                  <Badge
+                    variant="secondary"
+                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1000"
+                  >
+                    AI Agents
                   </Badge>
                 </div>
               </CardContent>
