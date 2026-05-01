@@ -111,6 +111,7 @@ export default function Portfolio() {
               <a
                 href="/Yasser-Ashraf-Flutter-Developer.pdf"
                 download="Yasser-Ashraf-Flutter-Developer.pdf"
+                title="Download Yasser Ashraf Flutter Developer CV"
               >
                 <Download className="mr-2 h-5 w-5" />
                 Download CV
