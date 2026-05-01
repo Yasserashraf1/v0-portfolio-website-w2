@@ -93,8 +93,7 @@ export default function Portfolio() {
             Hi, I'm <span className="text-primary">Yasser Ashraf</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto text-pretty animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200">
-            Mobile App Developer who turns ideas into production-ready mobile apps with Flutter | Senior Data Science
-            student passionate about AI & ML
+            AI-Assisted Software Engineer & Flutter Developer | Shipping production apps to Google Play | Securing large-scale backend architectures
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-500">
             <Button size="lg" className="text-lg px-8 hover:scale-105 transition-transform duration-200" asChild>
@@ -158,19 +157,19 @@ export default function Portfolio() {
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 pt-6 border-t border-border/50">
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-900">
                     <div className="text-2xl font-bold text-primary">4+</div>
-                    <div className="text-sm text-muted-foreground">Efficient Mobile App Projects</div>
+                    <div className="text-sm text-muted-foreground">Production Apps Shipped</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1000">
-                    <div className="text-2xl font-bold text-primary">3+</div>
-                    <div className="text-sm text-muted-foreground">Mobile App Certifications & Internships</div>
+                    <div className="text-2xl font-bold text-primary">1+</div>
+                    <div className="text-sm text-muted-foreground">Years Production Experience</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1100">
-                    <div className="text-2xl font-bold text-primary">3.6</div>
-                    <div className="text-sm text-muted-foreground">CGPA</div>
+                    <div className="text-2xl font-bold text-primary">100+</div>
+                    <div className="text-sm text-muted-foreground">API Endpoints Built</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1200">
-                    <div className="text-2xl font-bold text-primary">✨</div>
-                    <div className="text-sm text-muted-foreground">Efficient Data Science Experience</div>
+                    <div className="text-2xl font-bold text-primary">3.6</div>
+                    <div className="text-sm text-muted-foreground">University CGPA</div>
                   </div>
                 </div>
               </CardContent>
@@ -707,47 +706,64 @@ export default function Portfolio() {
           <div className="max-w-4xl mx-auto space-y-8">
             <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-left-4 duration-700 delay-100">
               <CardHeader>
-                <CardTitle>Mobile App Developer Trainee</CardTitle>
-                <CardDescription>Ministry of Communications and Information Technology (MCIT) - DEPI</CardDescription>
-                <p className="text-sm text-muted-foreground">Nov 2024 - May 2025 | Alexandria, Egypt (Hybrid)</p>
+                <CardTitle>AI-Assisted Software Engineer (Flutter)</CardTitle>
+                <CardDescription>Dakish | TAMMAM-ai</CardDescription>
+                <p className="text-sm text-muted-foreground">Mar 2026 - Present | Germany (Remote)</p>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Completed multiple hands-on projects covering Dart, Flutter, Kotlin, and Firebase integration</li>
-                  <li>Built cross-platform applications with responsive UI/UX design</li>
-                  <li>Applied Android security principles and version control with Git & GitHub</li>
-                  <li>Worked on real-world projects simulating industry environments</li>
+                  <li>Audited and verified AI-generated Pull Requests (PRs) from AI agents, ensuring code quality and architectural consistency</li>
+                  <li>Enforced strict Row-Level Security (RLS) policies on Supabase and validated complex database migrations for maximum data privacy</li>
+                  <li>Enhanced Flutter frontend for RTL languages, offline-first capabilities, and optimistic UI patterns for seamless user experience</li>
+                  <li>Collaborated directly with project owner to brainstorm features, validate technical roadmaps, and refine product UX/UI direction</li>
                 </ul>
               </CardContent>
             </Card>
 
             <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
               <CardHeader>
-                <CardTitle>Android Development Intern</CardTitle>
-                <CardDescription>Information Technology Institute (ITI)</CardDescription>
-                <p className="text-sm text-muted-foreground">Jul 2025 - Sep 2025 | Smart Village, Egypt</p>
+                <CardTitle>Freelance Full Stack Mobile App Engineer</CardTitle>
+                <CardDescription>Self-Employed - Order Platform</CardDescription>
+                <p className="text-sm text-muted-foreground">Apr 2026 - May 2026 | Palestine (Remote)</p>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Learned Kotlin for Android development and Git/GitHub best practices</li>
-                  <li>Participated in group final project "Nomly" as part of a 4-member team</li>
-                  <li>Contributed to app design and development using modern Android technologies</li>
+                  <li>Architected and developed two high-performance mobile apps (Customer & Admin) from scratch using Flutter and GetX state management</li>
+                  <li>Designed and built scalable PHP/MySQL REST API with Role-Based Access Control, intelligent regional routing algorithms, and 100+ endpoints</li>
+                  <li>Integrated Firebase Cloud Messaging (FCM) for real-time push notifications throughout complete order lifecycle</li>
+                  <li>Implemented advanced vendor operations including inventory management, dynamic image caching, and automated business-hour toggles</li>
                 </ul>
               </CardContent>
             </Card>
 
             <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
               <CardHeader>
-                <CardTitle>AI Intern</CardTitle>
-                <CardDescription>National Telecommunication Institute (NTI)</CardDescription>
-                <p className="text-sm text-muted-foreground">Aug 2024 | Smart Village, Egypt (Remote)</p>
+                <CardTitle>Mobile App Developer Trainee</CardTitle>
+                <CardDescription>Ministry of Communications and Information Technology (MCIT) - DEPI</CardDescription>
+                <p className="text-sm text-muted-foreground">Nov 2024 - May 2025 | Alexandria, Egypt</p>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Developed Python proficiency for AI and machine learning applications</li>
-                  <li>Gained hands-on experience with TensorFlow and real-world AI applications</li>
-                  <li>Implemented object detection using YOLOv8 and sentiment analysis with LSTM</li>
-                  <li>Built real-time object tracking and counting systems</li>
+                  <li>Completed comprehensive hands-on training covering Dart, Flutter, Kotlin, Firebase integration, and Android security</li>
+                  <li>Built cross-platform applications with responsive UI/UX design and solid performance optimization</li>
+                  <li>Mastered version control with Git & GitHub and best practices for collaborative development</li>
+                  <li>Participated in real-world projects simulating industry environments and professional development workflows</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-right-4 duration-700 delay-400">
+              <CardHeader>
+                <CardTitle>Data Analytics Trainee</CardTitle>
+                <CardDescription>Digital Egypt Pioneers Initiative (DEPI) - Round I</CardDescription>
+                <p className="text-sm text-muted-foreground">Apr 2024 - Sep 2024 | Alexandria, Egypt</p>
+              </CardHeader>
+              <CardContent>
+                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
+                  <li>Completed 20 technical tasks covering data preparation, analysis, visualization using Python and R</li>
+                  <li>Gained expertise in SQL querying, machine learning fundamentals, and data governance best practices</li>
+                  <li>Developed advanced data visualization skills using Tableau, ggplot2, and Google Colab/Jupyter Notebook</li>
+                  <li>Collaborated on final team project delivering actionable insights from real-world datasets</li>
                 </ul>
               </CardContent>
             </Card>
