@@ -276,6 +276,12 @@ export default function Portfolio() {
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-700"
                   >
+                    Supabase
+                  </Badge>
+                  <Badge
+                    variant="secondary"
+                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-800"
+                  >
                     SQLite
                   </Badge>
                   <Badge
@@ -773,7 +779,7 @@ export default function Portfolio() {
                     </div>
                   </div>
                 </div>
-                <div className="flex justify-center space-x-4 mt-8">
+                <div className="flex flex-wrap justify-center gap-3 mt-8">
                   <Button asChild>
                     <a href="mailto:yasserashraf3142@gmail.com">
                       <Mail className="mr-2 h-4 w-4" />
