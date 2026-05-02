@@ -109,7 +109,7 @@ export default function Portfolio() {
               asChild
             >
               <a
-                href="/Yasser-Ashraf-Flutter-Developer.pdf"
+                href="https://blobs.vusercontent.net/blob/Yasser%20Ashraf%20Flutter%20Developer-Hv2vJ9TZUdxrtES2RTykJwLXdUeg2z.pdf"
                 download="Yasser-Ashraf-Flutter-Developer.pdf"
                 title="Download Yasser Ashraf Flutter Developer CV"
               >
