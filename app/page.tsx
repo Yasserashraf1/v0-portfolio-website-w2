@@ -109,7 +109,7 @@ export default function Portfolio() {
               asChild
             >
               <a
-                href="/Yasser-Ashraf-Flutter-Developer.pdf"
+                href="https://blobs.vusercontent.net/blob/Yasser%20Ashraf%20Flutter%20Developer-Hv2vJ9TZUdxrtES2RTykJwLXdUeg2z.pdf"
                 download="Yasser-Ashraf-Flutter-Developer.pdf"
                 title="Download Yasser Ashraf Flutter Developer CV"
               >
@@ -178,6 +178,48 @@ export default function Portfolio() {
         </div>
       </section>
 
+      {/* Professional Experience Section */}
+      <section id="experience" className="py-20 px-4">
+        <div className="container mx-auto">
+          <h2 className="text-4xl font-bold text-center mb-12 animate-in fade-in slide-in-from-bottom-4 duration-700">
+            Professional Experience
+          </h2>
+          <div className="max-w-4xl mx-auto space-y-8">
+            <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-left-4 duration-700 delay-100">
+              <CardHeader>
+                <CardTitle>AI-Assisted Software Engineer (Flutter)</CardTitle>
+                <CardDescription>Dakish | TAMMAM-ai</CardDescription>
+                <p className="text-sm text-muted-foreground">Mar 2026 - Present | Germany (Remote)</p>
+              </CardHeader>
+              <CardContent>
+                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
+                  <li>Audited and verified AI-generated Pull Requests (PRs) from AI agents, ensuring code quality and architectural consistency</li>
+                  <li>Enforced strict Row-Level Security (RLS) policies on Supabase and validated complex database migrations for maximum data privacy</li>
+                  <li>Enhanced Flutter frontend for RTL languages, offline-first capabilities, and optimistic UI patterns for seamless user experience</li>
+                  <li>Collaborated directly with project owner to brainstorm features, validate technical roadmaps, and refine product UX/UI direction</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
+              <CardHeader>
+                <CardTitle>Freelance Full Stack Mobile App Engineer</CardTitle>
+                <CardDescription>Self-Employed - Order Platform</CardDescription>
+                <p className="text-sm text-muted-foreground">Apr 2026 - May 2026 | Palestine (Remote)</p>
+              </CardHeader>
+              <CardContent>
+                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
+                  <li>Architected and developed two high-performance mobile apps (Customer & Admin) from scratch using Flutter and GetX state management</li>
+                  <li>Designed and built scalable PHP/MySQL REST API with Role-Based Access Control, intelligent regional routing algorithms, and 100+ endpoints</li>
+                  <li>Integrated Firebase Cloud Messaging (FCM) for real-time push notifications throughout complete order lifecycle</li>
+                  <li>Implemented advanced vendor operations including inventory management, dynamic image caching, and automated business-hour toggles</li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       {/* Skills Section */}
       <section id="skills" className="py-20 px-4">
         <div className="container mx-auto">
@@ -233,6 +275,12 @@ export default function Portfolio() {
                   <Badge
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-700"
+                  >
+                    Supabase
+                  </Badge>
+                  <Badge
+                    variant="secondary"
+                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-800"
                   >
                     SQLite
                   </Badge>
@@ -312,12 +360,6 @@ export default function Portfolio() {
                   <Badge
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-600"
-                  >
-                    TensorFlow
-                  </Badge>
-                  <Badge
-                    variant="secondary"
-                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-700"
                   >
                     YOLOv8
                   </Badge>
@@ -694,49 +736,6 @@ export default function Portfolio() {
       </section>
 
       {/* Experience Section */}
-      <section id="experience" className="py-20 px-4">
-        <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-12 animate-in fade-in slide-in-from-bottom-4 duration-700">
-            Professional Experience
-          </h2>
-          <div className="max-w-4xl mx-auto space-y-8">
-            <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-left-4 duration-700 delay-100">
-              <CardHeader>
-                <CardTitle>AI-Assisted Software Engineer (Flutter)</CardTitle>
-                <CardDescription>Dakish | TAMMAM-ai</CardDescription>
-                <p className="text-sm text-muted-foreground">Mar 2026 - Present | Germany (Remote)</p>
-              </CardHeader>
-              <CardContent>
-                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Audited and verified AI-generated Pull Requests (PRs) from AI agents, ensuring code quality and architectural consistency</li>
-                  <li>Enforced strict Row-Level Security (RLS) policies on Supabase and validated complex database migrations for maximum data privacy</li>
-                  <li>Enhanced Flutter frontend for RTL languages, offline-first capabilities, and optimistic UI patterns for seamless user experience</li>
-                  <li>Collaborated directly with project owner to brainstorm features, validate technical roadmaps, and refine product UX/UI direction</li>
-                </ul>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
-              <CardHeader>
-                <CardTitle>Freelance Full Stack Mobile App Engineer</CardTitle>
-                <CardDescription>Self-Employed - Order Platform</CardDescription>
-                <p className="text-sm text-muted-foreground">Apr 2026 - May 2026 | Palestine (Remote)</p>
-              </CardHeader>
-              <CardContent>
-                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Architected and developed two high-performance mobile apps (Customer & Admin) from scratch using Flutter and GetX state management</li>
-                  <li>Designed and built scalable PHP/MySQL REST API with Role-Based Access Control, intelligent regional routing algorithms, and 100+ endpoints</li>
-                  <li>Integrated Firebase Cloud Messaging (FCM) for real-time push notifications throughout complete order lifecycle</li>
-                  <li>Implemented advanced vendor operations including inventory management, dynamic image caching, and automated business-hour toggles</li>
-                </ul>
-              </CardContent>
-            </Card>
-
-
-          </div>
-        </div>
-      </section>
-
       {/* Contact Section */}
       <section id="contact" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
@@ -780,7 +779,7 @@ export default function Portfolio() {
                     </div>
                   </div>
                 </div>
-                <div className="flex justify-center space-x-4 mt-8">
+                <div className="flex flex-wrap justify-center gap-3 mt-8">
                   <Button asChild>
                     <a href="mailto:yasserashraf3142@gmail.com">
                       <Mail className="mr-2 h-4 w-4" />
