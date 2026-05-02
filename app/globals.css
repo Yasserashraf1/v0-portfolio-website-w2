@@ -134,3 +134,46 @@
     font-family: var(--font-serif);
   }
 }
+
+/* Custom Animations */
+@layer utilities {
+  @keyframes slideDownFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideUpFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-slide-down {
+    animation: slideDownFadeIn 0.8s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUpFadeIn 0.8s ease-out forwards;
+  }
+
+  /* Scroll Reveal - starts invisible, animates when in view */
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  .scroll-reveal.in-view {
+    animation: slideUpFadeIn 0.8s ease-out forwards;
+  }
+}

@@ -7,8 +7,27 @@ import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download, MessageC
 import Image from "next/image"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { CertificatesCarousel } from "@/components/certificates-carousel"
+import { useEffect } from "react"
 
 export default function Portfolio() {
+  useEffect(() => {
+    // Scroll reveal observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view")
+          observer.unobserve(entry.target)
+        }
+      })
+    }, { threshold: 0.1 })
+
+    // Observe all scroll-reveal elements
+    const revealElements = document.querySelectorAll(".scroll-reveal")
+    revealElements.forEach((element) => observer.observe(element))
+
+    return () => observer.disconnect()
+  }, [])
+
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId)
     if (element) {
@@ -89,10 +108,10 @@ export default function Portfolio() {
               />
             </div>
           </div>
-          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-balance animate-in fade-in slide-in-from-bottom-4 duration-1000">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-balance animate-slide-down" style={{animationDelay: '0.1s'}}>
             Hi, I'm <span className="text-primary">Yasser Ashraf</span>
           </h1>
-          <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto text-pretty animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200">
+          <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto text-pretty animate-slide-down" style={{animationDelay: '0.3s'}}>
             AI-Assisted Software Engineer & Flutter Developer | Shipping production apps to Google Play | Securing large-scale backend architectures
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-500">
@@ -109,8 +128,9 @@ export default function Portfolio() {
               asChild
             >
               <a
-                href="https://blobs.vusercontent.net/blob/Yasser%20Ashraf%20Flutter%20Developer-Hv2vJ9TZUdxrtES2RTykJwLXdUeg2z.pdf"
-                download="Yasser-Ashraf-Flutter-Developer.pdf"
+                href="https://drive.google.com/file/d/1qGZyFeYHoZ2UwmGpS_cfNULzpgQ7hoEA/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
                 title="Download Yasser Ashraf Flutter Developer CV"
               >
                 <Download className="mr-2 h-5 w-5" />
@@ -124,11 +144,11 @@ export default function Portfolio() {
       {/* About Section */}
       <section id="about" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-12 animate-in fade-in slide-in-from-top-4 duration-700">
+          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
             About Me
           </h2>
           <div className="max-w-4xl mx-auto">
-            <Card className="relative overflow-hidden group hover:shadow-2xl transition-all duration-500 animate-in fade-in slide-in-from-right-8 duration-1000 delay-200">
+            <Card className="relative overflow-hidden group hover:shadow-2xl transition-all duration-500 scroll-reveal">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <CardContent className="p-8 relative z-10">
                 <div className="space-y-6">
@@ -181,7 +201,7 @@ export default function Portfolio() {
       {/* Professional Experience Section */}
       <section id="experience" className="py-20 px-4">
         <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-12 animate-in fade-in slide-in-from-bottom-4 duration-700">
+          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
             Professional Experience
           </h2>
           <div className="max-w-4xl mx-auto space-y-8">
@@ -223,8 +243,8 @@ export default function Portfolio() {
       {/* Skills Section */}
       <section id="skills" className="py-20 px-4">
         <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-12 animate-in fade-in slide-in-from-top-4 duration-700">
-            Core Skills
+          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
+            Technical Skills
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-8 duration-1000 delay-100 hover:rotate-1">
@@ -440,9 +460,9 @@ export default function Portfolio() {
       {/* What Sets Me Apart Section */}
       <section id="what-sets-me-apart" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-4 animate-in fade-in slide-in-from-top-4 duration-700">
-            🌟 What Sets Me Apart
-          </h2>
+        <h2 className="text-4xl font-bold text-center mb-4 scroll-reveal">
+          What Sets Me Apart
+        </h2>
           <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto animate-in fade-in slide-in-from-bottom-4 duration-700 delay-200">
             Discover the unique combination of skills and experiences that make me the ideal choice for your next
             project
@@ -546,7 +566,7 @@ export default function Portfolio() {
       {/* Featured Projects */}
       <section id="projects" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-12 animate-in fade-in slide-in-from-bottom-4 duration-700">
+          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
             Featured Projects
           </h2>
           <div className="grid md:grid-cols-2 gap-8">
@@ -739,8 +759,8 @@ export default function Portfolio() {
       {/* Contact Section */}
       <section id="contact" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-12 animate-in fade-in slide-in-from-bottom-4 duration-700">
-            Let's Connect
+          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
+            Let&apos;s Connect
           </h2>
           <div className="max-w-2xl mx-auto">
             <Card className="hover:shadow-xl transition-all duration-500 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-200">
