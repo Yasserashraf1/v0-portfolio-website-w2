@@ -106,6 +106,9 @@ export default function Portfolio() {
                 height={200}
                 className="rounded-full mx-auto mb-6 border-4 border-primary/20 shadow-lg animate-in fade-in zoom-in-50 duration-1000"
               />
+              <div className="absolute -bottom-1 left-1/2 z-10 flex -translate-x-1/2 translate-y-1/2 items-center whitespace-nowrap rounded-full border border-border bg-background px-4 py-2 text-xs font-semibold text-foreground shadow-lg sm:px-5 sm:py-2.5 sm:text-sm">
+                Where Creativity Meets Code
+              </div>
             </div>
           </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-6 text-balance animate-slide-down" style={{animationDelay: '0.1s'}}>
