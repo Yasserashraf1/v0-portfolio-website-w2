@@ -162,14 +162,14 @@ export default function Portfolio() {
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-500">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      Currently working remotely as a <strong className="text-primary">Software Engineer (Flutter)</strong> on a large-scale marketplace in Germany, contributing to production features, reviewing code, and helping maintain secure, scalable architecture.
+                      Previously worked remotely as a <strong className="text-primary">Software Engineer (Flutter)</strong> on a large-scale marketplace in Germany from March to June 2026, contributing to production features, UI improvements, bug fixes, and architecture reviews.
                     </p>
                   </div>
 
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-700">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      <strong className="text-primary">Stack:</strong> Flutter · Dart · Riverpod · BLoC/Cubit · Firebase · Supabase · REST APIs · Clean Architecture · MVVM. I hold a B.Sc. in Computer & Data Science from Alexandria University with an honors degree and a CGPA of 3.6/4.0.
+                      <strong className="text-primary">Mobile engineering focus:</strong> Flutter · Dart · Riverpod · BLoC/Cubit · Firebase · Supabase · REST APIs · Clean Architecture · MVVM. I hold a B.Sc. in Computer & Data Science from Alexandria University with an honors degree and a CGPA of 3.6/4.0.
                     </p>
                   </div>
                 </div>
@@ -184,56 +184,14 @@ export default function Portfolio() {
                     <div className="text-sm text-muted-foreground">Years Production Experience</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1100">
-                    <div className="text-2xl font-bold text-primary">100+</div>
-                    <div className="text-sm text-muted-foreground">API Endpoints Built</div>
+                    <div className="text-2xl font-bold text-primary">70+</div>
+                    <div className="text-sm text-muted-foreground">Mobile Screens Delivered</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1200">
                     <div className="text-2xl font-bold text-primary">3.6</div>
                     <div className="text-sm text-muted-foreground">University CGPA</div>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* Professional Experience Section */}
-      <section id="experience" className="py-20 px-4">
-        <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
-            Professional Experience
-          </h2>
-          <div className="max-w-4xl mx-auto space-y-8">
-            <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-left-4 duration-700 delay-100">
-              <CardHeader>
-                <CardTitle>Software Engineer (Flutter)</CardTitle>
-                <CardDescription>Dakish | TAMMAM-ai</CardDescription>
-                <p className="text-sm text-muted-foreground">Mar 2026 - Present | Germany (Remote)</p>
-              </CardHeader>
-              <CardContent>
-                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Reviewed and validated production pull requests, ensuring code quality, maintainability, and architectural consistency</li>
-                  <li>Enforced strict Row-Level Security (RLS) policies on Supabase and validated complex database migrations for maximum data privacy</li>
-                  <li>Enhanced Flutter frontend for RTL languages, offline-first capabilities, and optimistic UI patterns for seamless user experience</li>
-                  <li>Collaborated directly with project owner to brainstorm features, validate technical roadmaps, and refine product UX/UI direction</li>
-                </ul>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
-              <CardHeader>
-                <CardTitle>Freelance Full Stack Mobile App Engineer</CardTitle>
-                <CardDescription>Self-Employed - Order Platform</CardDescription>
-                <p className="text-sm text-muted-foreground">Apr 2026 - May 2026 | Palestine (Remote)</p>
-              </CardHeader>
-              <CardContent>
-                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Architected and developed two high-performance mobile apps (Customer & Admin) from scratch using Flutter and Riverpod state management</li>
-                  <li>Designed and integrated REST APIs with role-based access control, intelligent regional routing, and more than 100 production endpoints</li>
-                  <li>Integrated Firebase Cloud Messaging (FCM) for real-time push notifications throughout complete order lifecycle</li>
-                  <li>Implemented advanced vendor operations including inventory management, dynamic image caching, and automated business-hour toggles</li>
-                </ul>
               </CardContent>
             </Card>
           </div>
@@ -251,7 +209,7 @@ export default function Portfolio() {
               <CardHeader className="pb-4">
                 <CardTitle className="text-primary flex items-center space-x-2">
                   <div className="w-3 h-3 bg-primary rounded-full animate-bounce"></div>
-                  <span>Software Engineering & Mobile Development</span>
+                  <span>Mobile Development & State Management</span>
                 </CardTitle>
               </CardHeader>
               <CardContent>
@@ -272,13 +230,13 @@ export default function Portfolio() {
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-400"
                   >
-                    Android
+                    Java
                   </Badge>
                   <Badge
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-500"
                   >
-                    Kotlin
+                    OOP
                   </Badge>
                   <Badge
                     variant="secondary"
@@ -302,19 +260,19 @@ export default function Portfolio() {
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-800"
                   >
-                    REST API
+                    REST APIs
                   </Badge>
                   <Badge
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-900"
                   >
-                    MySQL
+                    BLoC / Cubit
                   </Badge>
                   <Badge
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1000"
                   >
-                    Sqflite
+                    Dio
                   </Badge>
                   <Badge
                     variant="secondary"
@@ -424,19 +382,19 @@ export default function Portfolio() {
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-700"
                   >
-                    MySQL
+                    Data Structures & Algorithms
                   </Badge>
                   <Badge
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-800"
                   >
-                    MongoDB
+                    Postman
                   </Badge>
                   <Badge
                     variant="secondary"
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-900"
                   >
-                    AI Agents
+                    Figma
                   </Badge>
                 </div>
               </CardContent>
@@ -463,10 +421,10 @@ export default function Portfolio() {
                     🎯
                   </div>
                 </div>
-                <h3 className="text-xl font-semibold mb-3 text-primary">Dual Expertise</h3>
+                <h3 className="text-xl font-semibold mb-3 text-primary">Mobile & Data Science</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  Strong software engineering foundations and mobile development experience help me build reliable,
-                  maintainable applications that solve real product problems
+                  Mobile development experience backed by data science foundations helps me build reliable,
+                  maintainable applications and reason clearly about real product problems
                 </p>
               </CardContent>
             </Card>
@@ -576,8 +534,7 @@ export default function Portfolio() {
                   <Badge>Flutter</Badge>
                   <Badge>Riverpod</Badge>
                   <Badge>REST API</Badge>
-                  <Badge>Firebase FCM</Badge>
-                  <Badge>FCM</Badge>
+                  <Badge>Firebase Cloud Messaging</Badge>
                   <Badge>E-Commerce</Badge>
                 </div>
                 <div className="flex gap-2">
@@ -683,6 +640,29 @@ export default function Portfolio() {
                 </div>
               </CardContent>
             </Card>
+
+            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-400">
+              <CardHeader>
+                <div className="flex justify-between items-start">
+                  <div>
+                    <CardTitle className="text-xl mb-2">SmartSchool – School Management Platform</CardTitle>
+                    <CardDescription>Flutter · Dart · Firebase · Clean Architecture</CardDescription>
+                  </div>
+                  <div className="w-[60px] h-[60px] rounded-lg bg-primary/10 flex items-center justify-center text-primary font-bold text-xl">S</div>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground mb-4">
+                  Mobile platform designed to connect students, parents, teachers, and school administrators through clear dashboards, structured academic workflows, and responsive Flutter interfaces.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <Badge>Flutter</Badge>
+                  <Badge>Dart</Badge>
+                  <Badge>Firebase</Badge>
+                  <Badge>Responsive UI</Badge>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
@@ -694,26 +674,30 @@ export default function Portfolio() {
           <div className="space-y-6">
             <Card className="hover:shadow-xl transition-all duration-500">
               <CardHeader>
-                <CardTitle>Software Engineer (Flutter)</CardTitle>
-                <CardDescription>Remote · Germany-based marketplace</CardDescription>
+                <CardTitle>Dakish – Arabic Marketplace App</CardTitle>
+                <CardDescription>Software Engineer (Flutter, AI-Assisted), Part-Time · Germany, Remote</CardDescription>
+                <p className="text-sm text-muted-foreground">Mar 2026 – Jun 2026</p>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
-                  <li>Build and maintain production Flutter features for a large-scale marketplace.</li>
-                  <li>Apply clean architecture, Riverpod state management, and secure mobile development practices.</li>
-                  <li>Collaborate with the engineering team through code reviews, debugging, and reliable API integrations.</li>
+                  <li>Improved UI/UX across marketplace screens, including category redesign, scrolling behavior, and listing flows.</li>
+                  <li>Resolved 20+ Flutter bugs across wallet, profile, search, navigation, and listing features, including asynchronous data updates and scroll-position handling.</li>
+                  <li>Audited Supabase security, backend configuration, and Flutter architecture, identifying permission issues and performance concerns.</li>
+                  <li>Documented system flows with structured AI-assisted technical specifications to guide implementation and collaborated with the project owner on product direction.</li>
                 </ul>
               </CardContent>
             </Card>
             <Card className="hover:shadow-xl transition-all duration-500">
               <CardHeader>
-                <CardTitle>Flutter Developer</CardTitle>
-                <CardDescription>Production mobile applications</CardDescription>
+                <CardTitle>Order – Delivery & E-Commerce Platform</CardTitle>
+                <CardDescription>Freelance Google Play Mobile App Engineer (Flutter) · Palestine, Remote</CardDescription>
+                <p className="text-sm text-muted-foreground">Apr 2026 – May 2026</p>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
-                  <li>Shipped production apps to Google Play, including Order, Naseej, and Renty.</li>
-                  <li>Developed scalable mobile experiences with Flutter, Dart, Riverpod, BLoC/Cubit, and REST APIs.</li>
+                  <li>Architected two production-grade Flutter apps, Customer Ordering and Vendor/Admin Dashboard, spanning 70+ screens with Riverpod state management and Arabic/English RTL/LTR localization.</li>
+                    <li>Engineered real-time order lifecycle tracking and alert dispatch with Firebase Cloud Messaging (FCM), including background handlers, token rotation, and deep-linked routing.</li>
+                  <li>Built secure, resilient REST networking with standardized error handling, Bearer token authorization, encryption at rest via flutter_secure_storage, and in-memory caching.</li>
                 </ul>
               </CardContent>
             </Card>
