@@ -7,9 +7,12 @@ import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download, MessageC
 import Image from "next/image"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { CertificatesCarousel } from "@/components/certificates-carousel"
-import { useEffect } from "react"
+import { useEffect, useState } from "react"
 
 export default function Portfolio() {
+  const [locale, setLocale] = useState<"en" | "ar">("en")
+  const isArabic = locale === "ar"
+
   useEffect(() => {
     // Scroll reveal observer
     const observer = new IntersectionObserver((entries) => {
@@ -38,52 +41,70 @@ export default function Portfolio() {
     }
   }
 
+  const copy = isArabic ? {
+    about: "نبذة عني", skills: "المهارات", whyMe: "ما يميزني", projects: "المشاريع", experience: "الخبرة المهنية", contact: "تواصل معي",
+    hero: "مهندس برمجيات ومطور تطبيقات Flutter | أبني تطبيقات منشورة على Google Play | أطور تطبيقات آمنة وقابلة للتوسع",
+    getInTouch: "تواصل معي", downloadCv: "تحميل السيرة الذاتية", creativity: "حيث يلتقي الإبداع بالبرمجة",
+    aboutTitle: "نبذة عني", experienceTitle: "الخبرة المهنية", skillsTitle: "المهارات التقنية", projectsTitle: "المشاريع المميزة", contactTitle: "تواصل معي",
+    contactIntro: "هل لديك فكرة أو فرصة تعاون؟ يسعدني أن أسمع منك.", email: "البريد الإلكتروني", phone: "الهاتف", location: "الموقع", linkedIn: "لينكدإن",
+    name: "ياسر أشرف", shipped: "تطبيقات منشورة", years: "سنوات من الخبرة العملية", screens: "شاشة في تطبيقات الهاتف", cgpa: "المعدل التراكمي الجامعي", googlePlay: "Google Play", code: "الكود", playStore: "متجر Google Play", builtWith: "بُني باستخدام Next.js وTailwind CSS",
+    setsApart: "ما يميزني", setsApartIntro: "اكتشف مزيج المهارات والخبرات الذي يساعدني على بناء حلول مناسبة لاحتياجات مشروعك.", mobileData: "تطبيقات الهاتف وعلوم البيانات", mobileDataText: "خبرتي في تطوير تطبيقات الهاتف، مع أساس قوي في علوم البيانات، تساعدني على بناء تطبيقات موثوقة وسهلة الصيانة وفهم مشكلات المنتجات بوضوح.", training: "تدريب عملي", trainingText: "ساعدني التدريب في مؤسسات MCIT وITI وNTI على فهم معايير الصناعة وأفضل ممارسات تطوير البرمجيات.", teamwork: "العمل الجماعي", teamworkText: "أمتلك خبرة في العمل ضمن فرق، مع تواصل واضح وقدرة على التعاون في المشاريع المعقدة.", learning: "التعلم المستمر", learningText: "أتابع التقنيات والاتجاهات الحديثة باستمرار لأستخدم حلولاً عصرية وفعالة.", problemSolving: "حل المشكلات", problemSolvingText: "أجمع بين التفكير التحليلي والتنفيذ العملي للتعامل مع التحديات المعقدة وتقديم حلول مفيدة.", endToEnd: "التطوير من البداية للنهاية", endToEndText: "من الفكرة إلى نشر التطبيق، أتابع دورة التطوير كاملة مع الاهتمام بالجودة والأداء.",
+  } : {
+    about: "About", skills: "Skills", whyMe: "Why Me", projects: "Projects", experience: "Experience", contact: "Contact",
+    hero: "Software Engineer & Flutter Developer | Shipping production apps to Google Play | Building secure, scalable applications",
+    getInTouch: "Get In Touch", downloadCv: "Download CV", creativity: "Where Creativity Meets Code",
+    aboutTitle: "About Me", experienceTitle: "Professional Experience", skillsTitle: "Technical Skills", projectsTitle: "Featured Projects", contactTitle: "Get In Touch",
+    contactIntro: "Have an idea or an opportunity? I would love to hear from you.", email: "Email", phone: "Phone", location: "Location", linkedIn: "LinkedIn",
+    name: "Yasser Ashraf", shipped: "Production Apps Shipped", years: "Years Production Experience", screens: "Mobile Screens Delivered", cgpa: "University CGPA", googlePlay: "Google Play", code: "Code", playStore: "Play Store", builtWith: "Built with Next.js and Tailwind CSS",
+    setsApart: "What Sets Me Apart", setsApartIntro: "Discover the combination of skills and experience that helps me build the right solution for your project.", mobileData: "Mobile & Data Science", mobileDataText: "Mobile development experience backed by data science foundations helps me build reliable, maintainable applications and reason clearly about real product problems.", training: "Industry Training", trainingText: "Training from MCIT, ITI, and NTI helped me learn industry standards and modern software development practices.", teamwork: "Team Collaboration", teamworkText: "I work effectively in team environments with clear communication and a collaborative approach to complex projects.", learning: "Continuous Learning", learningText: "I keep learning modern technologies and trends so projects benefit from current, practical solutions.", problemSolving: "Problem-Solving", problemSolvingText: "I combine analytical thinking with practical implementation to solve complex challenges and deliver useful solutions.", endToEnd: "End-to-End Development", endToEndText: "From idea to deployment, I manage the full development lifecycle with attention to quality and performance.",
+  }
+
   return (
-    <div className="min-h-screen bg-background">
+    <div lang={locale} dir={isArabic ? "rtl" : "ltr"} className="min-h-screen bg-background">
       {/* Navigation */}
       <nav className="sticky top-0 z-50 bg-background/80 backdrop-blur-sm border-b border-border">
         <div className="container mx-auto px-4 py-4">
           <div className="flex justify-between items-center">
             <h1 className="text-2xl font-bold text-primary animate-in fade-in slide-in-from-left-4 duration-700">
-              Yasser Ashraf
+              {copy.name}
             </h1>
             <div className="flex items-center space-x-6">
               <div className="hidden md:flex space-x-6 animate-in fade-in slide-in-from-right-4 duration-700 delay-200">
                 <button
                   onClick={() => scrollToSection("about")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
-                >
-                  About
+                  >
+                  {copy.about}
                 </button>
                 <button
                   onClick={() => scrollToSection("skills")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Skills
+                  {copy.skills}
                 </button>
                 <button
                   onClick={() => scrollToSection("what-sets-me-apart")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Why Me
+                  {copy.whyMe}
                 </button>
                 <button
                   onClick={() => scrollToSection("projects")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Projects
+                  {copy.projects}
                 </button>
                 <button
                   onClick={() => scrollToSection("experience")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Experience
+                  {copy.experience}
                 </button>
                 <button
                   onClick={() => scrollToSection("contact")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Contact
+                  {copy.contact}
                 </button>
               </div>
               <div className="animate-in fade-in slide-in-from-right-4 duration-700 delay-300">
@@ -101,28 +122,28 @@ export default function Portfolio() {
             <div className="relative inline-block">
               <Image
                 src="/images/photo-2025-09-04-23-11-36.jpeg"
-                alt="Yasser Ashraf"
+                alt={copy.name}
                 width={200}
                 height={200}
                 className="rounded-full mx-auto mb-6 border-4 border-primary/20 shadow-lg animate-in fade-in zoom-in-50 duration-1000"
               />
               <div className="absolute -bottom-5 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full border-2 border-border bg-background px-6 py-3 text-base font-semibold text-foreground shadow-md sm:px-7 sm:py-3.5 sm:text-lg">
                 <Glasses className="h-5 w-5 text-[#24104f]" strokeWidth={2.5} fill="#6d43b5" aria-hidden="true" />
-                <span>Where Creativity Meets Code</span>
+                <span>{copy.creativity}</span>
               </div>
             </div>
           </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-6 text-balance animate-slide-down" style={{animationDelay: '0.1s'}}>
-            Hi, I'm <span className="text-primary">Yasser Ashraf</span>
+            {isArabic ? "مرحباً، أنا " : "Hi, I'm "}<span className="text-primary">{copy.name}</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto text-pretty animate-slide-down" style={{animationDelay: '0.3s'}}>
-            Software Engineer & Flutter Developer | Shipping production apps to Google Play | Building secure, scalable applications
+{copy.hero}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-500">
             <Button size="lg" className="text-lg px-8 hover:scale-105 transition-transform duration-200" asChild>
               <a href="mailto:yasserashraf3142@gmail.com">
                 <Mail className="mr-2 h-5 w-5" />
-                Get In Touch
+                {copy.getInTouch}
               </a>
             </Button>
             <Button
@@ -138,7 +159,7 @@ export default function Portfolio() {
                 title="Download Yasser Ashraf Flutter Developer CV"
               >
                 <Download className="mr-2 h-5 w-5" />
-                Download CV
+                {copy.downloadCv}
               </a>
             </Button>
           </div>
@@ -149,7 +170,8 @@ export default function Portfolio() {
       <section id="about" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
           <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
-            About Me
+              {copy.aboutTitle}
+
           </h2>
           <div className="max-w-4xl mx-auto">
             <Card className="relative overflow-hidden group hover:shadow-2xl transition-all duration-500 scroll-reveal">
@@ -159,14 +181,14 @@ export default function Portfolio() {
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      <strong className="text-primary">Software Engineer and Flutter Developer</strong> with hands-on experience taking production mobile products from concept to Google Play. I build maintainable, user-focused applications with clean architecture, thoughtful state management, and reliable integrations.
+                      <strong className="text-primary">{isArabic ? "مهندس برمجيات ومطور تطبيقات Flutter" : "Software Engineer and Flutter Developer"}</strong> {isArabic ? "أمتلك خبرة عملية في تحويل منتجات الهاتف من الفكرة إلى النشر على Google Play، وأبني تطبيقات سهلة الصيانة تركز على المستخدم باستخدام بنية نظيفة وإدارة حالة واضحة وتكاملات موثوقة." : "with hands-on experience taking production mobile products from concept to Google Play. I build maintainable, user-focused applications with clean architecture, thoughtful state management, and reliable integrations."}
                     </p>
                   </div>
 
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-500">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      Previously worked remotely as a <strong className="text-primary">Software Engineer (Flutter)</strong> on Dakish, a Syrian Arabic marketplace serving customers through a client based in Germany, from March to June 2026. I contributed to production features, UI improvements, bug fixes, and architecture reviews.
+                      {isArabic ? "عملت سابقاً عن بُعد كـ " : "Previously worked remotely as a "}<strong className="text-primary">{isArabic ? "مهندس برمجيات (Flutter)" : "Software Engineer (Flutter)"}</strong> {isArabic ? "في تطبيق Dakish، وهو سوق إلكتروني سوري باللغة العربية يخدم العملاء، وكان العميل يقيم في ألمانيا، وذلك من مارس إلى يونيو 2026. ساهمت في تطوير ميزات حقيقية وتحسين الواجهات وإصلاح الأخطاء ومراجعة البنية البرمجية." : "on Dakish, a Syrian Arabic marketplace serving customers through a client based in Germany, from March to June 2026. I contributed to production features, UI improvements, bug fixes, and architecture reviews."}
                     </p>
                   </div>
 
@@ -180,7 +202,7 @@ export default function Portfolio() {
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-900">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      I hold a B.Sc. in Computer & Data Science from Alexandria University with an honors degree and a CGPA of 3.6/4.0.
+                      {isArabic ? "حاصل على بكالوريوس علوم الحاسب والبيانات من جامعة الإسكندرية مع مرتبة الشرف ومعدل تراكمي 3.6 من 4.0." : "I hold a B.Sc. in Computer & Data Science from Alexandria University with an honors degree and a CGPA of 3.6/4.0."}
                     </p>
                   </div>
                 </div>
@@ -188,19 +210,19 @@ export default function Portfolio() {
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 pt-6 border-t border-border/50">
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-900">
                     <div className="text-2xl font-bold text-primary">4+</div>
-                    <div className="text-sm text-muted-foreground">Production Apps Shipped</div>
+                    <div className="text-sm text-muted-foreground">{copy.shipped}</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1000">
                     <div className="text-2xl font-bold text-primary">1+</div>
-                    <div className="text-sm text-muted-foreground">Years Production Experience</div>
+                    <div className="text-sm text-muted-foreground">{copy.years}</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1100">
                     <div className="text-2xl font-bold text-primary">70+</div>
-                    <div className="text-sm text-muted-foreground">Mobile Screens Delivered</div>
+                    <div className="text-sm text-muted-foreground">{copy.screens}</div>
                   </div>
                   <div className="text-center animate-in fade-in zoom-in-50 duration-700 delay-1200">
                     <div className="text-2xl font-bold text-primary">3.6</div>
-                    <div className="text-sm text-muted-foreground">University CGPA</div>
+                    <div className="text-sm text-muted-foreground">{copy.cgpa}</div>
                   </div>
                 </div>
               </CardContent>
@@ -212,23 +234,23 @@ export default function Portfolio() {
       {/* Experience Section */}
       <section id="experience" className="py-20 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">Professional Experience</h2>
+          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">{copy.experienceTitle}</h2>
           <div className="space-y-6">
             <Card className="hover:shadow-xl transition-all duration-500">
               <CardHeader>
-                <CardTitle>Dakish – Arabic Marketplace App</CardTitle>
-                <CardDescription>Software Engineer (Flutter, AI-Assisted), Part-Time · Germany, Remote</CardDescription>
+                <CardTitle>{isArabic ? "Dakish – تطبيق سوق إلكتروني عربي" : "Dakish – Arabic Marketplace App"}</CardTitle>
+                <CardDescription>{isArabic ? "مهندس برمجيات (Flutter)، دوام جزئي · ألمانيا، عن بُعد" : "Software Engineer (Flutter, AI-Assisted), Part-Time · Germany, Remote"}</CardDescription>
                 <p className="text-sm text-muted-foreground">Mar 2026 – Jun 2026</p>
                 <Button size="sm" variant="outline" className="mt-3" asChild>
                   <a href="https://play.google.com/store/apps/details?id=com.dakish.app.dakish_app" target="_blank" rel="noopener noreferrer">
                     <ExternalLink className="mr-2 h-4 w-4" />
-                    Google Play
+                    {copy.googlePlay}
                   </a>
                 </Button>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
-                  <li>Improved UI/UX across marketplace screens, including category redesign, scrolling behavior, and listing flows.</li>
+                  <li>{isArabic ? "حسّنت تجربة وواجهة الاستخدام في شاشات السوق، بما في ذلك تصميم الأقسام وسلوك التمرير وخطوات عرض المنتجات." : "Improved UI/UX across marketplace screens, including category redesign, scrolling behavior, and listing flows."}</li>
                   <li>Resolved 20+ Flutter bugs across wallet, profile, search, navigation, and listing features, including asynchronous data updates and scroll-position handling.</li>
                   <li>Audited Supabase security, backend configuration, and Flutter architecture, identifying permission issues and performance concerns.</li>
                   <li>Documented system flows with structured AI-assisted technical specifications to guide implementation and collaborated with the project owner on product direction.</li>
@@ -238,18 +260,18 @@ export default function Portfolio() {
             <Card className="hover:shadow-xl transition-all duration-500">
               <CardHeader>
                 <CardTitle>Order – Delivery & E-Commerce Platform</CardTitle>
-                <CardDescription>Freelance Google Play Mobile App Engineer (Flutter) · Palestine, Remote</CardDescription>
+                <CardDescription>{isArabic ? "مهندس تطبيقات هاتف Flutter مستقل لمنصة Google Play · فلسطين، عن بُعد" : "Freelance Google Play Mobile App Engineer (Flutter) · Palestine, Remote"}</CardDescription>
                 <p className="text-sm text-muted-foreground">Apr 2026 – May 2026</p>
                 <Button size="sm" variant="outline" className="mt-3" asChild>
                   <a href="https://play.google.com/store/apps/details?id=com.yasser.order" target="_blank" rel="noopener noreferrer">
                     <ExternalLink className="mr-2 h-4 w-4" />
-                    Google Play
+                    {copy.googlePlay}
                   </a>
                 </Button>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
-                  <li>Architected two production-grade Flutter apps, Customer Ordering and Vendor/Admin Dashboard, spanning 70+ screens with Riverpod state management and Arabic/English RTL/LTR localization.</li>
+                  <li>{isArabic ? "صممت تطبيقين احترافيين بـ Flutter: تطبيق طلبات العملاء ولوحة تحكم البائع والإدارة، بأكثر من 70 شاشة، مع إدارة حالة Riverpod ودعم العربية والإنجليزية واتجاهي RTL وLTR." : "Architected two production-grade Flutter apps, Customer Ordering and Vendor/Admin Dashboard, spanning 70+ screens with Riverpod state management and Arabic/English RTL/LTR localization."}</li>
                   <li>Engineered real-time order lifecycle tracking and alert dispatch with Firebase Cloud Messaging (FCM), including background handlers, token rotation, and deep-linked routing.</li>
                   <li>Built secure, resilient REST networking with standardized error handling, Bearer token authorization, encryption at rest via flutter_secure_storage, and in-memory caching.</li>
                 </ul>
@@ -263,14 +285,15 @@ export default function Portfolio() {
       <section id="skills" className="py-20 px-4">
         <div className="container mx-auto">
           <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
-            Technical Skills
+              {copy.skillsTitle}
+
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-8 duration-1000 delay-100 hover:rotate-1">
               <CardHeader className="pb-4">
                 <CardTitle className="text-primary flex items-center space-x-2">
                   <div className="w-3 h-3 bg-primary rounded-full animate-bounce"></div>
-                  <span>Mobile Development & State Management</span>
+                  <span>{isArabic ? "تطوير تطبيقات الهاتف وإدارة الحالة" : "Mobile Development & State Management"}</span>
                 </CardTitle>
               </CardHeader>
               <CardContent>
@@ -361,7 +384,7 @@ export default function Portfolio() {
               <CardHeader className="pb-4">
                 <CardTitle className="text-primary flex items-center space-x-2">
                   <div className="w-3 h-3 bg-primary rounded-full animate-bounce delay-100"></div>
-                  <span>Data Science & AI</span>
+                  <span>{isArabic ? "علوم البيانات والذكاء الاصطناعي" : "Data Science & AI"}</span>
                 </CardTitle>
               </CardHeader>
               <CardContent>
@@ -416,7 +439,7 @@ export default function Portfolio() {
               <CardHeader className="pb-4">
                 <CardTitle className="text-primary flex items-center space-x-2">
                   <div className="w-3 h-3 bg-primary rounded-full animate-bounce delay-200"></div>
-                  <span>Tools & Technologies</span>
+                  <span>{isArabic ? "الأدوات والتقنيات" : "Tools & Technologies"}</span>
                 </CardTitle>
               </CardHeader>
               <CardContent>
@@ -464,15 +487,14 @@ export default function Portfolio() {
         </div>
       </section>
 
-      {/* What Sets Me Apart Section */}
+      {/* {copy.setsApart} Section */}
       <section id="what-sets-me-apart" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
         <h2 className="text-4xl font-bold text-center mb-4 scroll-reveal">
-          What Sets Me Apart
+          {copy.setsApart}
         </h2>
           <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto animate-in fade-in slide-in-from-bottom-4 duration-700 delay-200">
-            Discover the unique combination of skills and experiences that make me the ideal choice for your next
-            project
+            {copy.setsApartIntro}
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
             <Card className="group hover:shadow-lg transition-all duration-300 hover:-translate-y-1 animate-in fade-in slide-in-from-left-8 duration-1000 delay-100 hover:rotate-1">
@@ -482,10 +504,9 @@ export default function Portfolio() {
                     🎯
                   </div>
                 </div>
-                <h3 className="text-xl font-semibold mb-3 text-primary">Mobile & Data Science</h3>
+                <h3 className="text-xl font-semibold mb-3 text-primary">{copy.mobileData}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  Mobile development experience backed by data science foundations helps me build reliable,
-                  maintainable applications and reason clearly about real product problems
+                  {copy.mobileDataText}
                 </p>
               </CardContent>
             </Card>
@@ -497,10 +518,9 @@ export default function Portfolio() {
                     🏆
                   </div>
                 </div>
-                <h3 className="text-xl font-semibold mb-3 text-primary">Industry Training</h3>
+                <h3 className="text-xl font-semibold mb-3 text-primary">{copy.training}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  Comprehensive training from prestigious institutions (MCIT, ITI, NTI) ensures I'm equipped with the
-                  latest industry standards and best practices
+                  {copy.trainingText}
                 </p>
               </CardContent>
             </Card>
@@ -512,7 +532,7 @@ export default function Portfolio() {
                     🤝
                   </div>
                 </div>
-                <h3 className="text-xl font-semibold mb-3 text-primary">Team Collaboration</h3>
+                <h3 className="text-xl font-semibold mb-3 text-primary">{copy.teamwork}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   Proven experience working in team environments with strong communication skills and ability to
                   collaborate effectively on complex projects
@@ -527,7 +547,7 @@ export default function Portfolio() {
                     📚
                   </div>
                 </div>
-                <h3 className="text-xl font-semibold mb-3 text-primary">Continuous Learning</h3>
+                <h3 className="text-xl font-semibold mb-3 text-primary">{copy.learning}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   Always staying updated with latest technologies and trends, ensuring your projects leverage
                   cutting-edge solutions and modern development practices
@@ -542,7 +562,7 @@ export default function Portfolio() {
                     🧠
                   </div>
                 </div>
-                <h3 className="text-xl font-semibold mb-3 text-primary">Problem-Solving</h3>
+                <h3 className="text-xl font-semibold mb-3 text-primary">{copy.problemSolving}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   Strong analytical thinking combined with practical implementation skills to tackle complex challenges
                   and deliver innovative solutions
@@ -557,7 +577,7 @@ export default function Portfolio() {
                     🚀
                   </div>
                 </div>
-                <h3 className="text-xl font-semibold mb-3 text-primary">End-to-End Development</h3>
+                <h3 className="text-xl font-semibold mb-3 text-primary">{copy.endToEnd}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   From ideation to deployment of production-ready applications, I handle the complete development
                   lifecycle with attention to quality and performance
@@ -574,7 +594,8 @@ export default function Portfolio() {
       <section id="projects" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
           <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
-            Featured Projects
+              {copy.projectsTitle}
+
           </h2>
           <div className="grid md:grid-cols-2 gap-8">
             <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-4 duration-700 delay-100">
@@ -602,13 +623,13 @@ export default function Portfolio() {
                   <Button size="sm" variant="outline" asChild>
                     <a href="https://github.com/Order-gaza" target="_blank" rel="noopener noreferrer">
                       <Github className="mr-2 h-4 w-4" />
-                      Code
+                      {copy.code}
                     </a>
                   </Button>
                   <Button size="sm" variant="outline" asChild>
                     <a href="https://play.google.com/store/apps/details?id=com.yasser.order" target="_blank" rel="noopener noreferrer">
                       <ExternalLink className="mr-2 h-4 w-4" />
-                      Play Store
+                      {copy.playStore}
                     </a>
                   </Button>
                 </div>
@@ -642,13 +663,13 @@ export default function Portfolio() {
                   <Button size="sm" variant="outline" asChild>
                     <a href="https://github.com/naseej-egypt" target="_blank" rel="noopener noreferrer">
                       <Github className="mr-2 h-4 w-4" />
-                      Code
+                      {copy.code}
                     </a>
                   </Button>
                   <Button size="sm" variant="outline" asChild>
                     <a href="https://play.google.com/store/apps/details?id=com.yasser.naseej" target="_blank" rel="noopener noreferrer">
                       <ExternalLink className="mr-2 h-4 w-4" />
-                      Play Store
+                      {copy.playStore}
                     </a>
                   </Button>
                 </div>
@@ -679,13 +700,13 @@ export default function Portfolio() {
                   <Button size="sm" variant="outline" asChild>
                     <a href="https://github.com/renty0/renty" target="_blank" rel="noopener noreferrer">
                       <Github className="mr-2 h-4 w-4" />
-                      Code
+                      {copy.code}
                     </a>
                   </Button>
                   <Button size="sm" variant="outline" asChild>
                     <a href="https://play.google.com/store/apps/details?id=com.yasser.renty" target="_blank" rel="noopener noreferrer">
                       <ExternalLink className="mr-2 h-4 w-4" />
-                      Play Store
+                      {copy.playStore}
                     </a>
                   </Button>
                 </div>
@@ -741,28 +762,28 @@ export default function Portfolio() {
                   <div className="flex items-center space-x-3">
                     <Mail className="h-5 w-5 text-primary" />
                     <div>
-                      <p className="font-medium">Email</p>
+                      <p className="font-medium">{copy.email}</p>
                       <p className="text-muted-foreground">yasserashraf3142@gmail.com</p>
                     </div>
                   </div>
                   <div className="flex items-center space-x-3">
                     <Phone className="h-5 w-5 text-primary" />
                     <div>
-                      <p className="font-medium">Phone</p>
+                      <p className="font-medium">{copy.phone}</p>
                       <p className="text-muted-foreground">+201003640081</p>
                     </div>
                   </div>
                   <div className="flex items-center space-x-3">
                     <MapPin className="h-5 w-5 text-primary" />
                     <div>
-                      <p className="font-medium">Location</p>
+                      <p className="font-medium">{copy.location}</p>
                       <p className="text-muted-foreground">Alexandria, Egypt</p>
                     </div>
                   </div>
                   <div className="flex items-center space-x-3">
                     <Linkedin className="h-5 w-5 text-primary" />
                     <div>
-                      <p className="font-medium">LinkedIn</p>
+                      <p className="font-medium">{copy.linkedIn}</p>
                       <p className="text-muted-foreground">in/yasserashraf</p>
                     </div>
                   </div>
@@ -771,7 +792,7 @@ export default function Portfolio() {
                   <Button asChild>
                     <a href="mailto:yasserashraf3142@gmail.com">
                       <Mail className="mr-2 h-4 w-4" />
-                      Send Email
+                      {isArabic ? "إرسال بريد إلكتروني" : "Send Email"}
                     </a>
                   </Button>
                   <Button variant="outline" asChild>
@@ -806,7 +827,7 @@ export default function Portfolio() {
       {/* Footer */}
       <footer className="py-8 px-4 border-t border-border">
         <div className="container mx-auto text-center">
-          <p className="text-muted-foreground">© 2025 Yasser Ashraf. Built with Next.js and Tailwind CSS.</p>
+          <p className="text-muted-foreground">© 2025 {copy.name}. {copy.builtWith}</p>
         </div>
       </footer>
     </div>
