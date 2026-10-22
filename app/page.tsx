@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download, MessageCircle } from "lucide-react"
+import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download, MessageCircle, Glasses } from "lucide-react"
 import Image from "next/image"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { CertificatesCarousel } from "@/components/certificates-carousel"
@@ -106,8 +106,9 @@ export default function Portfolio() {
                 height={200}
                 className="rounded-full mx-auto mb-6 border-4 border-primary/20 shadow-lg animate-in fade-in zoom-in-50 duration-1000"
               />
-              <div className="absolute -bottom-1 left-1/2 z-10 flex -translate-x-1/2 translate-y-1/2 items-center whitespace-nowrap rounded-full border border-border bg-background px-4 py-2 text-xs font-semibold text-foreground shadow-lg sm:px-5 sm:py-2.5 sm:text-sm">
-                Where Creativity Meets Code
+              <div className="absolute -bottom-5 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full border-2 border-border bg-background px-6 py-3 text-base font-semibold text-foreground shadow-md sm:px-7 sm:py-3.5 sm:text-lg">
+                <Glasses className="h-5 w-5 text-[#4c2a85]" strokeWidth={2.5} aria-hidden="true" />
+                <span>Where Creativity Meets Code</span>
               </div>
             </div>
           </div>
