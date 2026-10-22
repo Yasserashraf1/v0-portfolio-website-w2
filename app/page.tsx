@@ -107,15 +107,7 @@ export default function Portfolio() {
                   {copy.contact}
                 </button>
               </div>
-              <div className="flex items-center gap-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-300">
-                <button
-                  type="button"
-                  onClick={() => setLocale(isArabic ? "en" : "ar")}
-                  className="rounded-full border border-border bg-background px-3 py-2 text-xs font-semibold text-foreground shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground"
-                  aria-label={isArabic ? "Switch to English" : "التبديل إلى العربية"}
-                >
-                  {isArabic ? "EN" : "عربي"}
-                </button>
+              <div className="animate-in fade-in slide-in-from-right-4 duration-700 delay-300">
                 <ThemeToggle />
               </div>
             </div>
