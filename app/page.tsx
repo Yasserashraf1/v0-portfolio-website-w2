@@ -107,7 +107,7 @@ export default function Portfolio() {
                 className="rounded-full mx-auto mb-6 border-4 border-primary/20 shadow-lg animate-in fade-in zoom-in-50 duration-1000"
               />
               <div className="absolute -bottom-5 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full border-2 border-border bg-background px-6 py-3 text-base font-semibold text-foreground shadow-md sm:px-7 sm:py-3.5 sm:text-lg">
-                <Glasses className="h-5 w-5 text-[#4c2a85]" strokeWidth={2.5} aria-hidden="true" />
+                <Glasses className="h-5 w-5 text-[#24104f]" strokeWidth={2.5} fill="#6d43b5" aria-hidden="true" />
                 <span>Where Creativity Meets Code</span>
               </div>
             </div>
