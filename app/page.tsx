@@ -239,6 +239,12 @@ export default function Portfolio() {
                 <CardTitle>Order – Delivery & E-Commerce Platform</CardTitle>
                 <CardDescription>Freelance Google Play Mobile App Engineer (Flutter) · Palestine, Remote</CardDescription>
                 <p className="text-sm text-muted-foreground">Apr 2026 – May 2026</p>
+                <Button size="sm" variant="outline" className="mt-3" asChild>
+                  <a href="https://play.google.com/store/apps/details?id=com.yasser.order" target="_blank" rel="noopener noreferrer">
+                    <ExternalLink className="mr-2 h-4 w-4" />
+                    Google Play
+                  </a>
+                </Button>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
