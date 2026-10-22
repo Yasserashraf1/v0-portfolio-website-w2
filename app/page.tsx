@@ -689,7 +689,7 @@ export default function Portfolio() {
                     <CardTitle className="text-xl mb-2">SmartSchool – School Management Platform</CardTitle>
                     <CardDescription>Flutter · Dart · Firebase · Clean Architecture</CardDescription>
                   </div>
-                  <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-YZl3k9cfsPqemNiQ62jVGu3osoEcZe.png" alt="Smart School logo" width={60} height={60} className="w-[60px] h-[60px] rounded-lg object-cover" />
+                  <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tecPoB-CyRBgCaIKgrmvIlCyAruZvpd4z3OUF.jpg" alt="Smart School app logo" width={60} height={60} className="w-[60px] h-[60px] rounded-lg object-cover" />
                 </div>
               </CardHeader>
               <CardContent>
@@ -702,6 +702,12 @@ export default function Portfolio() {
                   <Badge>Firebase</Badge>
                   <Badge>Responsive UI</Badge>
                 </div>
+                <Button size="sm" variant="outline" asChild>
+                  <a href="https://yasser-ashraf.itch.io/smart-school-interactive-educational-platform" target="_blank" rel="noopener noreferrer">
+                    <ExternalLink className="mr-2 h-4 w-4" />
+                    Preview &amp; Download
+                  </a>
+                </Button>
               </CardContent>
             </Card>
           </div>
