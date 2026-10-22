@@ -7,9 +7,12 @@ import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download, MessageC
 import Image from "next/image"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { CertificatesCarousel } from "@/components/certificates-carousel"
-import { useEffect } from "react"
+import { useEffect, useState } from "react"
 
 export default function Portfolio() {
+  const [locale, setLocale] = useState<"en" | "ar">("en")
+  const isArabic = locale === "ar"
+
   useEffect(() => {
     // Scroll reveal observer
     const observer = new IntersectionObserver((entries) => {
@@ -38,8 +41,22 @@ export default function Portfolio() {
     }
   }
 
+  const copy = isArabic ? {
+    about: "نبذة عني", skills: "المهارات", whyMe: "لماذا أنا", projects: "المشاريع", experience: "الخبرة", contact: "تواصل معي",
+    hero: "مهندس برمجيات ومطور Flutter | أبني تطبيقات إنتاجية منشورة على Google Play | أطور تطبيقات آمنة وقابلة للتوسع",
+    getInTouch: "تواصل معي", downloadCv: "تحميل السيرة الذاتية", creativity: "حيث يلتقي الإبداع بالبرمجة",
+    aboutTitle: "نبذة عني", experienceTitle: "الخبرة المهنية", skillsTitle: "المهارات التقنية", projectsTitle: "المشاريع المميزة", contactTitle: "تواصل معي",
+    contactIntro: "هل لديك فكرة أو فرصة تعاون؟ يسعدني التواصل معك.", email: "البريد الإلكتروني", phone: "الهاتف", location: "الموقع", linkedIn: "لينكدإن",
+  } : {
+    about: "About", skills: "Skills", whyMe: "Why Me", projects: "Projects", experience: "Experience", contact: "Contact",
+    hero: "Software Engineer & Flutter Developer | Shipping production apps to Google Play | Building secure, scalable applications",
+    getInTouch: "Get In Touch", downloadCv: "Download CV", creativity: "Where Creativity Meets Code",
+    aboutTitle: "About Me", experienceTitle: "Professional Experience", skillsTitle: "Technical Skills", projectsTitle: "Featured Projects", contactTitle: "Get In Touch",
+    contactIntro: "Have an idea or an opportunity? I would love to hear from you.", email: "Email", phone: "Phone", location: "Location", linkedIn: "LinkedIn",
+  }
+
   return (
-    <div className="min-h-screen bg-background">
+    <div lang={locale} dir={isArabic ? "rtl" : "ltr"} className="min-h-screen bg-background">
       {/* Navigation */}
       <nav className="sticky top-0 z-50 bg-background/80 backdrop-blur-sm border-b border-border">
         <div className="container mx-auto px-4 py-4">
@@ -52,41 +69,49 @@ export default function Portfolio() {
                 <button
                   onClick={() => scrollToSection("about")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
-                >
-                  About
+                  >
+                  {copy.about}
                 </button>
                 <button
                   onClick={() => scrollToSection("skills")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Skills
+                  {copy.skills}
                 </button>
                 <button
                   onClick={() => scrollToSection("what-sets-me-apart")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Why Me
+                  {copy.whyMe}
                 </button>
                 <button
                   onClick={() => scrollToSection("projects")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Projects
+                  {copy.projects}
                 </button>
                 <button
                   onClick={() => scrollToSection("experience")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Experience
+                  {copy.experience}
                 </button>
                 <button
                   onClick={() => scrollToSection("contact")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
-                  Contact
+                  {copy.contact}
                 </button>
               </div>
-              <div className="animate-in fade-in slide-in-from-right-4 duration-700 delay-300">
+              <div className="flex items-center gap-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-300">
+                <button
+                  type="button"
+                  onClick={() => setLocale(isArabic ? "en" : "ar")}
+                  className="rounded-full border border-border bg-background px-3 py-2 text-xs font-semibold text-foreground shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground"
+                  aria-label={isArabic ? "Switch to English" : "التبديل إلى العربية"}
+                >
+                  {isArabic ? "EN" : "عربي"}
+                </button>
                 <ThemeToggle />
               </div>
             </div>
@@ -108,21 +133,21 @@ export default function Portfolio() {
               />
               <div className="absolute -bottom-5 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full border-2 border-border bg-background px-6 py-3 text-base font-semibold text-foreground shadow-md sm:px-7 sm:py-3.5 sm:text-lg">
                 <Glasses className="h-5 w-5 text-[#24104f]" strokeWidth={2.5} fill="#6d43b5" aria-hidden="true" />
-                <span>Where Creativity Meets Code</span>
+                <span>{copy.creativity}</span>
               </div>
             </div>
           </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-6 text-balance animate-slide-down" style={{animationDelay: '0.1s'}}>
-            Hi, I'm <span className="text-primary">Yasser Ashraf</span>
+            {isArabic ? "مرحباً، أنا " : "Hi, I'm "}<span className="text-primary">Yasser Ashraf</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto text-pretty animate-slide-down" style={{animationDelay: '0.3s'}}>
-            Software Engineer & Flutter Developer | Shipping production apps to Google Play | Building secure, scalable applications
+{copy.hero}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-500">
             <Button size="lg" className="text-lg px-8 hover:scale-105 transition-transform duration-200" asChild>
               <a href="mailto:yasserashraf3142@gmail.com">
                 <Mail className="mr-2 h-5 w-5" />
-                Get In Touch
+                {copy.getInTouch}
               </a>
             </Button>
             <Button
@@ -138,7 +163,7 @@ export default function Portfolio() {
                 title="Download Yasser Ashraf Flutter Developer CV"
               >
                 <Download className="mr-2 h-5 w-5" />
-                Download CV
+                {copy.downloadCv}
               </a>
             </Button>
           </div>
@@ -149,7 +174,8 @@ export default function Portfolio() {
       <section id="about" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
           <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
-            About Me
+              {copy.aboutTitle}
+
           </h2>
           <div className="max-w-4xl mx-auto">
             <Card className="relative overflow-hidden group hover:shadow-2xl transition-all duration-500 scroll-reveal">
@@ -212,7 +238,7 @@ export default function Portfolio() {
       {/* Experience Section */}
       <section id="experience" className="py-20 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">Professional Experience</h2>
+          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">{copy.experienceTitle}</h2>
           <div className="space-y-6">
             <Card className="hover:shadow-xl transition-all duration-500">
               <CardHeader>
@@ -263,7 +289,8 @@ export default function Portfolio() {
       <section id="skills" className="py-20 px-4">
         <div className="container mx-auto">
           <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
-            Technical Skills
+              {copy.skillsTitle}
+
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-8 duration-1000 delay-100 hover:rotate-1">
@@ -574,7 +601,8 @@ export default function Portfolio() {
       <section id="projects" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
           <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
-            Featured Projects
+              {copy.projectsTitle}
+
           </h2>
           <div className="grid md:grid-cols-2 gap-8">
             <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-4 duration-700 delay-100">
