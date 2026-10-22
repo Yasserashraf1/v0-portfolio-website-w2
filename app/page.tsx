@@ -128,7 +128,7 @@ export default function Portfolio() {
               asChild
             >
               <a
-                href="https://drive.google.com/file/d/1qGZyFeYHoZ2UwmGpS_cfNULzpgQ7hoEA/view?usp=sharing"
+                href="https://drive.google.com/file/d/1r15lZ_B4Bbn3gl3uvA7dU7Hhi2TWHRQG/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Download Yasser Ashraf Flutter Developer CV"
@@ -162,14 +162,21 @@ export default function Portfolio() {
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-500">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      Previously worked remotely as a <strong className="text-primary">Software Engineer (Flutter)</strong> on a large-scale marketplace in Germany from March to June 2026, contributing to production features, UI improvements, bug fixes, and architecture reviews.
+                      Previously worked remotely as a <strong className="text-primary">Software Engineer (Flutter)</strong> on Dakish, a Syrian Arabic marketplace serving customers through a client based in Germany, from March to June 2026. I contributed to production features, UI improvements, bug fixes, and architecture reviews.
                     </p>
                   </div>
 
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-700">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      <strong className="text-primary">Mobile engineering focus:</strong> Flutter · Dart · Riverpod · BLoC/Cubit · Firebase · Supabase · REST APIs · Clean Architecture · MVVM. I hold a B.Sc. in Computer & Data Science from Alexandria University with an honors degree and a CGPA of 3.6/4.0.
+                      <strong className="text-primary">Mobile engineering focus:</strong> Flutter · Dart · Riverpod · BLoC/Cubit · Firebase · Supabase · REST APIs · Clean Architecture · MVVM.
+                    </p>
+                  </div>
+
+                  <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-900">
+                    <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
+                    <p className="text-lg leading-relaxed">
+                      I hold a B.Sc. in Computer & Data Science from Alexandria University with an honors degree and a CGPA of 3.6/4.0.
                     </p>
                   </div>
                 </div>
@@ -192,6 +199,44 @@ export default function Portfolio() {
                     <div className="text-sm text-muted-foreground">University CGPA</div>
                   </div>
                 </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Experience Section */}
+      <section id="experience" className="py-20 px-4">
+        <div className="container mx-auto max-w-4xl">
+          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">Professional Experience</h2>
+          <div className="space-y-6">
+            <Card className="hover:shadow-xl transition-all duration-500">
+              <CardHeader>
+                <CardTitle>Dakish – Arabic Marketplace App</CardTitle>
+                <CardDescription>Software Engineer (Flutter, AI-Assisted), Part-Time · Germany, Remote</CardDescription>
+                <p className="text-sm text-muted-foreground">Mar 2026 – Jun 2026</p>
+              </CardHeader>
+              <CardContent>
+                <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
+                  <li>Improved UI/UX across marketplace screens, including category redesign, scrolling behavior, and listing flows.</li>
+                  <li>Resolved 20+ Flutter bugs across wallet, profile, search, navigation, and listing features, including asynchronous data updates and scroll-position handling.</li>
+                  <li>Audited Supabase security, backend configuration, and Flutter architecture, identifying permission issues and performance concerns.</li>
+                  <li>Documented system flows with structured AI-assisted technical specifications to guide implementation and collaborated with the project owner on product direction.</li>
+                </ul>
+              </CardContent>
+            </Card>
+            <Card className="hover:shadow-xl transition-all duration-500">
+              <CardHeader>
+                <CardTitle>Order – Delivery & E-Commerce Platform</CardTitle>
+                <CardDescription>Freelance Google Play Mobile App Engineer (Flutter) · Palestine, Remote</CardDescription>
+                <p className="text-sm text-muted-foreground">Apr 2026 – May 2026</p>
+              </CardHeader>
+              <CardContent>
+                <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
+                  <li>Architected two production-grade Flutter apps, Customer Ordering and Vendor/Admin Dashboard, spanning 70+ screens with Riverpod state management and Arabic/English RTL/LTR localization.</li>
+                  <li>Engineered real-time order lifecycle tracking and alert dispatch with Firebase Cloud Messaging (FCM), including background handlers, token rotation, and deep-linked routing.</li>
+                  <li>Built secure, resilient REST networking with standardized error handling, Bearer token authorization, encryption at rest via flutter_secure_storage, and in-memory caching.</li>
+                </ul>
               </CardContent>
             </Card>
           </div>
@@ -661,44 +706,6 @@ export default function Portfolio() {
                   <Badge>Firebase</Badge>
                   <Badge>Responsive UI</Badge>
                 </div>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* Experience Section */}
-      <section id="experience" className="py-20 px-4">
-        <div className="container mx-auto max-w-4xl">
-          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">Professional Experience</h2>
-          <div className="space-y-6">
-            <Card className="hover:shadow-xl transition-all duration-500">
-              <CardHeader>
-                <CardTitle>Dakish – Arabic Marketplace App</CardTitle>
-                <CardDescription>Software Engineer (Flutter, AI-Assisted), Part-Time · Germany, Remote</CardDescription>
-                <p className="text-sm text-muted-foreground">Mar 2026 – Jun 2026</p>
-              </CardHeader>
-              <CardContent>
-                <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
-                  <li>Improved UI/UX across marketplace screens, including category redesign, scrolling behavior, and listing flows.</li>
-                  <li>Resolved 20+ Flutter bugs across wallet, profile, search, navigation, and listing features, including asynchronous data updates and scroll-position handling.</li>
-                  <li>Audited Supabase security, backend configuration, and Flutter architecture, identifying permission issues and performance concerns.</li>
-                  <li>Documented system flows with structured AI-assisted technical specifications to guide implementation and collaborated with the project owner on product direction.</li>
-                </ul>
-              </CardContent>
-            </Card>
-            <Card className="hover:shadow-xl transition-all duration-500">
-              <CardHeader>
-                <CardTitle>Order – Delivery & E-Commerce Platform</CardTitle>
-                <CardDescription>Freelance Google Play Mobile App Engineer (Flutter) · Palestine, Remote</CardDescription>
-                <p className="text-sm text-muted-foreground">Apr 2026 – May 2026</p>
-              </CardHeader>
-              <CardContent>
-                <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
-                  <li>Architected two production-grade Flutter apps, Customer Ordering and Vendor/Admin Dashboard, spanning 70+ screens with Riverpod state management and Arabic/English RTL/LTR localization.</li>
-                    <li>Engineered real-time order lifecycle tracking and alert dispatch with Firebase Cloud Messaging (FCM), including background handlers, token rotation, and deep-linked routing.</li>
-                  <li>Built secure, resilient REST networking with standardized error handling, Bearer token authorization, encryption at rest via flutter_secure_storage, and in-memory caching.</li>
-                </ul>
               </CardContent>
             </Card>
           </div>
