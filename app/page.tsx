@@ -215,6 +215,12 @@ export default function Portfolio() {
                 <CardTitle>Dakish – Arabic Marketplace App</CardTitle>
                 <CardDescription>Software Engineer (Flutter, AI-Assisted), Part-Time · Germany, Remote</CardDescription>
                 <p className="text-sm text-muted-foreground">Mar 2026 – Jun 2026</p>
+                <Button size="sm" variant="outline" className="mt-3" asChild>
+                  <a href="https://play.google.com/store/apps/details?id=com.dakish.app.dakish_app" target="_blank" rel="noopener noreferrer">
+                    <ExternalLink className="mr-2 h-4 w-4" />
+                    Google Play
+                  </a>
+                </Button>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
@@ -595,12 +601,6 @@ export default function Portfolio() {
                       Play Store
                     </a>
                   </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <a href="https://order-gaza.web.app/" target="_blank" rel="noopener noreferrer">
-                      <Download className="mr-2 h-4 w-4" />
-                      Web App
-                    </a>
-                  </Button>
                 </div>
               </CardContent>
             </Card>
@@ -636,13 +636,9 @@ export default function Portfolio() {
                     </a>
                   </Button>
                   <Button size="sm" variant="outline" asChild>
-                    <a
-                      href="https://www.notion.so/269a69d3cbe68029a23cc8c536bc5e20?pvs=25"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a href="https://play.google.com/store/apps/details?id=com.yasser.naseej" target="_blank" rel="noopener noreferrer">
                       <ExternalLink className="mr-2 h-4 w-4" />
-                      Demo
+                      Play Store
                     </a>
                   </Button>
                 </div>
@@ -656,7 +652,7 @@ export default function Portfolio() {
                     <CardTitle className="text-xl mb-2">Renty – Sports Equipment Rental Platform</CardTitle>
                     <CardDescription>Flutter · BLoC/Cubit · Clean Architecture | Graduation Project</CardDescription>
                   </div>
-                  <div className="w-[60px] h-[60px] rounded-lg bg-primary/10 flex items-center justify-center text-primary font-bold text-xl">R</div>
+                  <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-d6dnqB7fyArWB3SH9njhj7PhubPBrK.png" alt="Renty logo" width={60} height={60} className="w-[60px] h-[60px] rounded-lg object-cover" />
                 </div>
               </CardHeader>
               <CardContent>
@@ -693,12 +689,12 @@ export default function Portfolio() {
                     <CardTitle className="text-xl mb-2">SmartSchool – School Management Platform</CardTitle>
                     <CardDescription>Flutter · Dart · Firebase · Clean Architecture</CardDescription>
                   </div>
-                  <div className="w-[60px] h-[60px] rounded-lg bg-primary/10 flex items-center justify-center text-primary font-bold text-xl">S</div>
+                  <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-YZl3k9cfsPqemNiQ62jVGu3osoEcZe.png" alt="Smart School logo" width={60} height={60} className="w-[60px] h-[60px] rounded-lg object-cover" />
                 </div>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground mb-4">
-                  Mobile platform designed to connect students, parents, teachers, and school administrators through clear dashboards, structured academic workflows, and responsive Flutter interfaces.
+                  Offline-capable educational platform for Egyptian secondary students, combining structured lessons, embedded video resources, interactive quizzes, gamification, profiles, and progress tracking in a modular Flutter architecture. SQLite persistence keeps learning data available without an internet connection.
                 </p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   <Badge>Flutter</Badge>
