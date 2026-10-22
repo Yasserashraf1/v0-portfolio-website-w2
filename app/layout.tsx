@@ -18,9 +18,9 @@ const sourceSans = Source_Sans_3({
 })
 
 export const metadata: Metadata = {
-  title: "Yasser Ashraf - Mobile App Developer & Data Scientist",
+  title: "Yasser Ashraf - Software Engineer & Flutter Developer",
   description:
-    "Professional portfolio of Yasser Ashraf, a Flutter developer and Data Science student passionate about creating intelligent mobile applications.",
+    "Portfolio of Yasser Ashraf, a Software Engineer and Flutter Developer building secure, scalable production mobile applications with Flutter and Dart.",
   generator: "v0.app",
   icons: {
     icon: [

@@ -112,7 +112,7 @@ export default function Portfolio() {
             Hi, I'm <span className="text-primary">Yasser Ashraf</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto text-pretty animate-slide-down" style={{animationDelay: '0.3s'}}>
-            AI-Assisted Software Engineer & Flutter Developer | Shipping production apps to Google Play | Securing large-scale backend architectures
+            Software Engineer & Flutter Developer | Shipping production apps to Google Play | Building secure, scalable applications
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-500">
             <Button size="lg" className="text-lg px-8 hover:scale-105 transition-transform duration-200" asChild>
@@ -155,21 +155,21 @@ export default function Portfolio() {
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      <strong className="text-primary">Flutter Developer</strong> with 1+ year of experience shipping production apps to Google Play. I take projects from zero to live — <strong className="text-primary">Order</strong> (multi-platform delivery ecosystem) and <strong className="text-primary">Naseej</strong> (full-stack Egyptian carpets marketplace) are live proof.
+                      <strong className="text-primary">Software Engineer and Flutter Developer</strong> with hands-on experience taking production mobile products from concept to Google Play. I build maintainable, user-focused applications with clean architecture, thoughtful state management, and reliable integrations.
                     </p>
                   </div>
 
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-500">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      Currently working remotely as an <strong className="text-primary">AI-Assisted Software Engineer</strong> on a large-scale marketplace in Germany, reviewing AI-generated code and enforcing security architecture on production codebases.
+                      Currently working remotely as a <strong className="text-primary">Software Engineer (Flutter)</strong> on a large-scale marketplace in Germany, contributing to production features, reviewing code, and helping maintain secure, scalable architecture.
                     </p>
                   </div>
 
                   <div className="flex items-start space-x-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-700">
                     <div className="w-2 h-2 bg-primary rounded-full mt-3 flex-shrink-0 animate-pulse"></div>
                     <p className="text-lg leading-relaxed">
-                      <strong className="text-primary">Stack:</strong> Flutter · Dart · GetX · Riverpod · Firebase · PHP/MySQL · REST APIs · MVVM. Final-year Data Science student at Alexandria University (CGPA 3.6/4.0), graduating July 2026 — I build apps that are functional, secure, and intelligent.
+                      <strong className="text-primary">Stack:</strong> Flutter · Dart · Riverpod · BLoC/Cubit · Firebase · Supabase · REST APIs · Clean Architecture · MVVM. I hold a B.Sc. in Computer & Data Science from Alexandria University with an honors degree and a CGPA of 3.6/4.0.
                     </p>
                   </div>
                 </div>
@@ -207,13 +207,13 @@ export default function Portfolio() {
           <div className="max-w-4xl mx-auto space-y-8">
             <Card className="hover:shadow-lg transition-all duration-300 animate-in fade-in slide-in-from-left-4 duration-700 delay-100">
               <CardHeader>
-                <CardTitle>AI-Assisted Software Engineer (Flutter)</CardTitle>
+                <CardTitle>Software Engineer (Flutter)</CardTitle>
                 <CardDescription>Dakish | TAMMAM-ai</CardDescription>
                 <p className="text-sm text-muted-foreground">Mar 2026 - Present | Germany (Remote)</p>
               </CardHeader>
               <CardContent>
                 <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Audited and verified AI-generated Pull Requests (PRs) from AI agents, ensuring code quality and architectural consistency</li>
+                  <li>Reviewed and validated production pull requests, ensuring code quality, maintainability, and architectural consistency</li>
                   <li>Enforced strict Row-Level Security (RLS) policies on Supabase and validated complex database migrations for maximum data privacy</li>
                   <li>Enhanced Flutter frontend for RTL languages, offline-first capabilities, and optimistic UI patterns for seamless user experience</li>
                   <li>Collaborated directly with project owner to brainstorm features, validate technical roadmaps, and refine product UX/UI direction</li>
@@ -229,8 +229,8 @@ export default function Portfolio() {
               </CardHeader>
               <CardContent>
                 <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                  <li>Architected and developed two high-performance mobile apps (Customer & Admin) from scratch using Flutter and GetX state management</li>
-                  <li>Designed and built scalable PHP/MySQL REST API with Role-Based Access Control, intelligent regional routing algorithms, and 100+ endpoints</li>
+                  <li>Architected and developed two high-performance mobile apps (Customer & Admin) from scratch using Flutter and Riverpod state management</li>
+                  <li>Designed and integrated REST APIs with role-based access control, intelligent regional routing, and more than 100 production endpoints</li>
                   <li>Integrated Firebase Cloud Messaging (FCM) for real-time push notifications throughout complete order lifecycle</li>
                   <li>Implemented advanced vendor operations including inventory management, dynamic image caching, and automated business-hour toggles</li>
                 </ul>
@@ -251,7 +251,7 @@ export default function Portfolio() {
               <CardHeader className="pb-4">
                 <CardTitle className="text-primary flex items-center space-x-2">
                   <div className="w-3 h-3 bg-primary rounded-full animate-bounce"></div>
-                  <span>Mobile Development</span>
+                  <span>Software Engineering & Mobile Development</span>
                 </CardTitle>
               </CardHeader>
               <CardContent>
@@ -267,12 +267,6 @@ export default function Portfolio() {
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-300"
                   >
                     Dart
-                  </Badge>
-                  <Badge
-                    variant="secondary"
-                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-300"
-                  >
-                    Php
                   </Badge>
                   <Badge
                     variant="secondary"
@@ -339,12 +333,6 @@ export default function Portfolio() {
                     className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1100"
                   >
                     Riverpod
-                  </Badge>
-                  <Badge
-                    variant="secondary"
-                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-110 animate-in fade-in zoom-in-50 duration-500 delay-1100"
-                  >
-                    GetX
                   </Badge>
                 </div>
               </CardContent>
@@ -477,8 +465,8 @@ export default function Portfolio() {
                 </div>
                 <h3 className="text-xl font-semibold mb-3 text-primary">Dual Expertise</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  Unique combination of mobile development and data science skills enables me to build intelligent,
-                  data-driven applications that stand out in the market
+                  Strong software engineering foundations and mobile development experience help me build reliable,
+                  maintainable applications that solve real product problems
                 </p>
               </CardContent>
             </Card>
@@ -575,20 +563,20 @@ export default function Portfolio() {
                 <div className="flex justify-between items-start">
                   <div>
                     <CardTitle className="text-xl mb-2">Order – Delivery & E-Commerce Platform</CardTitle>
-                    <CardDescription>Flutter + PHP/MySQL | Apr 2026</CardDescription>
+                    <CardDescription>Flutter · Riverpod · Firebase | Production App</CardDescription>
                   </div>
                   <Image src="/launcher1.jpg" alt="Order App" width={60} height={60} className="rounded-lg" />
                 </div>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground mb-4">
-                  Comprehensive delivery & e-commerce ecosystem with dedicated Customer and Admin mobile apps built with Flutter and GetX. Engineered scalable PHP/MySQL REST API handling complex regional order routing, strict access controls, and real-time FCM push notifications for seamless order fulfillment.
+                  Comprehensive delivery and e-commerce ecosystem with dedicated Customer and Admin mobile apps built with Flutter and Riverpod. Features resilient REST networking, regional order routing, secure authentication, and real-time FCM push notifications throughout the order lifecycle.
                 </p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   <Badge>Flutter</Badge>
-                  <Badge>GetX</Badge>
-                  <Badge>PHP</Badge>
-                  <Badge>MySQL</Badge>
+                  <Badge>Riverpod</Badge>
+                  <Badge>REST API</Badge>
+                  <Badge>Firebase FCM</Badge>
                   <Badge>FCM</Badge>
                   <Badge>E-Commerce</Badge>
                 </div>
@@ -620,120 +608,27 @@ export default function Portfolio() {
                 <div className="flex justify-between items-start">
                   <div>
                     <CardTitle className="text-xl mb-2">Naseej – Egyptian Handmade Carpets</CardTitle>
-                    <CardDescription>Flutter + PHP/MySQL | Dec 2025</CardDescription>
+                    <CardDescription>Flutter · Riverpod · REST API | Production App</CardDescription>
                   </div>
                   <Image src="./naseej-logo.png" alt="Naseej App" width={60} height={60} className="rounded-lg" />
                 </div>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground mb-4">
-                  Full-stack multi-app e-commerce ecosystem for Egyptian handmade carpets. Features customer app, admin
-                  panel, secure JWT authentication, role-based access, real-time updates, and 100+ API endpoints with
-                  advanced product management and order processing.
+                  Full-scale e-commerce ecosystem for Egyptian handmade carpets, spanning dedicated customer and admin Flutter apps. Features Riverpod state management, secure authentication, role-based access, real-time updates, product customization, and advanced order processing.
                 </p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   <Badge>Flutter</Badge>
-                  <Badge>PHP</Badge>
-                  <Badge>MySQL</Badge>
-                  <Badge>E-Commerce</Badge>
-                  <Badge>JWT Auth</Badge>
+                  <Badge>Riverpod</Badge>
                   <Badge>RESTful API</Badge>
-                </div>
-                <div className="flex gap-2">
-                  <Button size="sm" variant="outline" asChild>
-                    <a href="https://github.com/naseej-egypt" target="_blank" rel="noopener noreferrer">
-                      <Github className="mr-2 h-4 w-4" />
-                      Code
-                    </a>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <a href="https://play.google.com/store/apps/details?id=com.yasser.naseej" target="_blank" rel="noopener noreferrer">
-                      <ExternalLink className="mr-2 h-4 w-4" />
-                      Play Store
-                    </a>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <a href="https://naseej-460f5.web.app/" target="_blank" rel="noopener noreferrer">
-                      <Download className="mr-2 h-4 w-4" />
-                      Web App
-                    </a>
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
 
-            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
-              <CardHeader>
-                <div className="flex justify-between items-start">
-                  <div>
-                    <CardTitle className="text-xl mb-2">Smart School – Interactive Educational Platform</CardTitle>
-                    <CardDescription>Flutter + Provider + SQLite | 2025</CardDescription>
-                  </div>
-                  <Image
-                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/x3QhM5-MoswyVrqKiHBNVo7HMKx63oqpL4YUR.jpg"
-                    alt="Smart School"
-                    width={60}
-                    height={60}
-                    className="rounded-lg"
-                  />
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">
-                  Comprehensive offline-first Flutter app for Egyptian secondary students with Provider state management and SQLite local storage. Features customized gamification and seamless multimedia learning experience designed to enhance educational engagement.
-                </p>
-                <div className="flex flex-wrap gap-2 mb-4">
-                  <Badge>Flutter</Badge>
-                  <Badge>Provider</Badge>
-                  <Badge>SQLite</Badge>
-                  <Badge>Education</Badge>
-                  <Badge>Gamification</Badge>
-                  <Badge>Offline-First</Badge>
-                </div>
-                <div className="flex gap-2">
-                  <Button size="sm" variant="outline" asChild>
-                    <a href="https://github.com/Yasserashraf1/Smart-School-Interactive-Educational-Platform" target="_blank" rel="noopener noreferrer">
-                      <Github className="mr-2 h-4 w-4" />
-                      Code
-                    </a>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <a href="https://yasser-ashraf.itch.io/smart-school-interactive-educational-platform" target="_blank" rel="noopener noreferrer">
-                      <Download className="mr-2 h-4 w-4" />
-                      Download
-                    </a>
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-right-4 duration-700 delay-400">
-              <CardHeader>
-                <div className="flex justify-between items-start">
-                  <div>
-                    <CardTitle className="text-xl mb-2">Notes App – Flutter & PHP</CardTitle>
-                    <CardDescription>Flutter + PHP/MySQL | Sep 2025</CardDescription>
-                  </div>
-                  <Image src="/notes-app.png" alt="Notes App" width={60} height={60} className="rounded-lg" />
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">
-                  Full-stack notes application with secure authentication, user profiles, and file uploads. Features
-                  multi-language support, dark/light mode, favorites system, and real-time sync with modern responsive
-                  UI/UX.
-                </p>
-                <div className="flex flex-wrap gap-2 mb-4">
-                  <Badge>Flutter</Badge>
-                  <Badge>PHP</Badge>
-                  <Badge>MySQL</Badge>
                   <Badge>Authentication</Badge>
                   <Badge>Multi-language</Badge>
                   <Badge>Real-time</Badge>
                 </div>
                 <div className="flex gap-2">
                   <Button size="sm" variant="outline" asChild>
-                    <a href="https://github.com/Yasserashraf1/Notes-App" target="_blank" rel="noopener noreferrer">
+                    <a href="https://github.com/naseej-egypt" target="_blank" rel="noopener noreferrer">
                       <Github className="mr-2 h-4 w-4" />
                       Code
                     </a>
@@ -751,11 +646,81 @@ export default function Portfolio() {
                 </div>
               </CardContent>
             </Card>
+
+            <Card className="group hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
+              <CardHeader>
+                <div className="flex justify-between items-start">
+                  <div>
+                    <CardTitle className="text-xl mb-2">Renty – Sports Equipment Rental Platform</CardTitle>
+                    <CardDescription>Flutter · BLoC/Cubit · Clean Architecture | Graduation Project</CardDescription>
+                  </div>
+                  <div className="w-[60px] h-[60px] rounded-lg bg-primary/10 flex items-center justify-center text-primary font-bold text-xl">R</div>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground mb-4">
+                  Production-ready peer-to-peer rental platform built across 30+ responsive screens. Includes secure startup root and jailbreak detection, Android screenshot prevention with FLAG_SECURE, real-time chat, audio messaging, and WebSocket-powered communication.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <Badge>Flutter</Badge>
+                  <Badge>BLoC/Cubit</Badge>
+                  <Badge>Clean Architecture</Badge>
+                  <Badge>WebSockets</Badge>
+                </div>
+                <div className="flex gap-2">
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://github.com/renty0/renty" target="_blank" rel="noopener noreferrer">
+                      <Github className="mr-2 h-4 w-4" />
+                      Code
+                    </a>
+                  </Button>
+                  <Button size="sm" variant="outline" asChild>
+                    <a href="https://play.google.com/store/apps/details?id=com.yasser.renty" target="_blank" rel="noopener noreferrer">
+                      <ExternalLink className="mr-2 h-4 w-4" />
+                      Play Store
+                    </a>
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
 
       {/* Experience Section */}
+      <section id="experience" className="py-20 px-4">
+        <div className="container mx-auto max-w-4xl">
+          <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">Professional Experience</h2>
+          <div className="space-y-6">
+            <Card className="hover:shadow-xl transition-all duration-500">
+              <CardHeader>
+                <CardTitle>Software Engineer (Flutter)</CardTitle>
+                <CardDescription>Remote · Germany-based marketplace</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
+                  <li>Build and maintain production Flutter features for a large-scale marketplace.</li>
+                  <li>Apply clean architecture, Riverpod state management, and secure mobile development practices.</li>
+                  <li>Collaborate with the engineering team through code reviews, debugging, and reliable API integrations.</li>
+                </ul>
+              </CardContent>
+            </Card>
+            <Card className="hover:shadow-xl transition-all duration-500">
+              <CardHeader>
+                <CardTitle>Flutter Developer</CardTitle>
+                <CardDescription>Production mobile applications</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
+                  <li>Shipped production apps to Google Play, including Order, Naseej, and Renty.</li>
+                  <li>Developed scalable mobile experiences with Flutter, Dart, Riverpod, BLoC/Cubit, and REST APIs.</li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       {/* Contact Section */}
       <section id="contact" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
