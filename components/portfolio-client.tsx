@@ -168,7 +168,7 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
               asChild
             >
               <a
-                href="https://drive.google.com/file/d/1r15lZ_B4Bbn3gl3uvA7dU7Hhi2TWHRQG/view?usp=sharing"
+                href="https://drive.google.com/file/d/1fRK4doYTn43RkBnpHNXTDbnJCDLvwYIn/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Download Yasser Ashraf Flutter Developer CV"
