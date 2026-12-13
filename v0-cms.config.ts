@@ -14,6 +14,15 @@ export default defineConfig({
         liveLabel: z.string().optional(),
         playStoreUrl: fields.url().optional(),
         previewUrl: fields.url().optional(),
+        demoAccess: z.object({
+          notice: z.string(),
+          accounts: z.array(z.object({
+            role: z.string(),
+            email: z.string().email(),
+            password: z.string(),
+            accessScope: z.string(),
+          })),
+        }).optional(),
       }),
     }),
   },
