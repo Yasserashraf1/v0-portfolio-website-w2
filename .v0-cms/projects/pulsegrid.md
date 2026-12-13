@@ -13,6 +13,7 @@ tags:
   - Arabic/English
 position: 0
 descriptor: Flutter · Supabase · PostgreSQL · AI-Assisted Operations
+image: /images/pulsegrid-logo.png
 liveUrl: https://pulsegrid-26f18.web.app/
 liveLabel: Live Demo
 sourceUrl: https://github.com/Yasserashraf1/PulseGrid-Showcase/tree/main
