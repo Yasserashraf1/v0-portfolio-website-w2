@@ -684,7 +684,7 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
                     <Phone className="h-5 w-5 text-primary" />
                     <div>
                       <p className="font-medium">{copy.phone}</p>
-                      <p className="text-muted-foreground">+201003640081</p>
+                      <p className="text-muted-foreground">+201507719037</p>
                     </div>
                   </div>
                   <div className="flex items-center space-x-3">
@@ -723,7 +723,7 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
                   </Button>
                   <Button variant="outline" asChild>
                     <a
-                      href="https://wa.me/201003640081?text=Hello%20Eng.Yasser%20I%20saw%20your%20portfolio%20and%20want%20to%20connect%20with%20you"
+                      href="https://wa.me/201507719037?text=Hello%20Eng.Yasser%20I%20saw%20your%20portfolio%20and%20want%20to%20connect%20with%20you"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
