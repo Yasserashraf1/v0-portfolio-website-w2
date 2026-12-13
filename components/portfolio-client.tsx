@@ -22,6 +22,10 @@ export type PortfolioProject = {
   liveLabel?: string
   playStoreUrl?: string
   previewUrl?: string
+  demoAccess?: {
+    notice: string
+    accounts: { role: string; email: string; password: string; accessScope: string }[]
+  }
 }
 
 export default function Portfolio({ projects }: { projects: PortfolioProject[] }) {
@@ -638,6 +642,38 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
                   </CardHeader>
                   <CardContent>
                     <p className="mb-4 leading-relaxed text-muted-foreground">{project.description}</p>
+                    {project.demoAccess && (
+                      <details className="mb-4 rounded-md border border-border">
+                        <summary className="cursor-pointer px-4 py-3 font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                          Demo Access
+                        </summary>
+                        <div className="border-t border-border px-4 py-3">
+                          <p className="mb-3 text-sm leading-relaxed text-muted-foreground">{project.demoAccess.notice}</p>
+                          <div className="overflow-x-auto">
+                            <table className="w-full min-w-[620px] text-left text-sm">
+                              <thead>
+                                <tr className="border-b border-border text-muted-foreground">
+                                  <th scope="col" className="px-2 py-2 font-medium">Role</th>
+                                  <th scope="col" className="px-2 py-2 font-medium">Email</th>
+                                  <th scope="col" className="px-2 py-2 font-medium">Password</th>
+                                  <th scope="col" className="px-2 py-2 font-medium">Access scope</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                {project.demoAccess.accounts.map((account) => (
+                                  <tr key={account.email} className="border-b border-border last:border-0">
+                                    <td className="px-2 py-2 align-top">{account.role}</td>
+                                    <td className="px-2 py-2 align-top">{account.email}</td>
+                                    <td className="px-2 py-2 align-top"><code>{account.password}</code></td>
+                                    <td className="px-2 py-2 align-top">{account.accessScope}</td>
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                      </details>
+                    )}
                     <div className="mb-4 flex flex-wrap gap-2">
                       {project.tags.map((tag) => <Badge key={tag}>{tag}</Badge>)}
                     </div>

@@ -18,4 +18,19 @@ liveUrl: https://pulsegrid-26f18.web.app/
 liveLabel: Live Demo
 sourceUrl: https://github.com/Yasserashraf1/PulseGrid-Showcase/tree/main
 sourceLabel: Source Code
+demoAccess:
+  notice: These credentials are intended for the public demo environment only. Demo accounts and data may be reset periodically. Please use these accounts for evaluation only and do not store personal or sensitive information in the demo workspace.
+  accounts:
+    - role: Admin
+      email: yassermohammed3142@gmail.com
+      password: testadmin12
+      accessScope: Company-wide operational access
+    - role: Employee
+      email: yasergaber143210@gmail.com
+      password: test@123
+      accessScope: Employee access, limited by department membership
+    - role: Employee
+      email: omarahmed3142@gmail.com
+      password: test@123
+      accessScope: Employee access, limited by department membership
 ---
