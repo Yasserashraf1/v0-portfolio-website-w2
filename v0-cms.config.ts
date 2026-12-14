@@ -14,6 +14,14 @@ export default defineConfig({
         liveLabel: z.string().optional(),
         playStoreUrl: fields.url().optional(),
         previewUrl: fields.url().optional(),
+        videos: z.array(z.object({
+          title: z.string().min(1),
+          videoUrl: fields.url(),
+          poster: fields.image().optional(),
+          duration: z.string().optional(),
+          captionsUrl: fields.url().optional(),
+          captionsLanguage: z.enum(["ar", "en"]).optional(),
+        })).optional(),
         demoAccess: z.object({
           notice: z.string(),
           accounts: z.array(z.object({
