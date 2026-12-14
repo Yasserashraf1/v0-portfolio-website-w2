@@ -15,4 +15,11 @@ image: /launcher1.jpg
 sourceUrl: https://github.com/Order-gaza
 sourceLabel: Code
 playStoreUrl: https://play.google.com/store/apps/details?id=com.yasser.order
+videos:
+  - title: Customer App Demo
+    videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/order_user_v1%20%281080p%29-tdukwztP9njcpqxnUy2elZ030qZvzD.mp4
+    duration: '0:48'
+  - title: Admin App Demo
+    videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/order%20admin-P5V7SPpV9jOhkQA1fqHQhPWUA8hUYF.mp4
+    duration: '1:33'
 ---
