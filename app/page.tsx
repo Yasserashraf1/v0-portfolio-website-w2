@@ -19,6 +19,7 @@ export default async function Page() {
       liveLabel: entry.data.liveLabel,
       playStoreUrl: entry.data.playStoreUrl,
       previewUrl: entry.data.previewUrl,
+      videos: entry.data.videos,
       demoAccess: entry.data.demoAccess,
     }))
 

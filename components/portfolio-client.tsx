@@ -22,6 +22,14 @@ export type PortfolioProject = {
   liveLabel?: string
   playStoreUrl?: string
   previewUrl?: string
+  videos?: {
+    title: string
+    videoUrl: string
+    poster?: string
+    duration?: string
+    captionsUrl?: string
+    captionsLanguage?: "ar" | "en"
+  }[]
   demoAccess?: {
     notice: string
     accounts: { role: string; email: string; password: string; accessScope: string }[]
@@ -642,6 +650,41 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
                   </CardHeader>
                   <CardContent>
                     <p className="mb-4 leading-relaxed text-muted-foreground">{project.description}</p>
+                    {project.videos?.length ? (
+                      <div className="mb-6 flex flex-col gap-4">
+                        {project.videos.map((video) => (
+                          <div key={`${project.slug}-${video.videoUrl}`} className="overflow-hidden rounded-xl border border-border bg-card">
+                            <div className="flex items-center justify-between gap-3 px-4 py-3">
+                              <div className="min-w-0">
+                                <p className="truncate font-semibold">{video.title}</p>
+                                <p className="text-sm text-muted-foreground">{isArabic ? "جولة داخل التطبيق" : "App walkthrough"}</p>
+                              </div>
+                              {video.duration && <Badge variant="secondary">{video.duration}</Badge>}
+                            </div>
+                            <video
+                              className="aspect-video w-full bg-foreground object-contain"
+                              controls
+                              playsInline
+                              preload="none"
+                              poster={video.poster || project.image}
+                              aria-label={`${project.title}: ${video.title}`}
+                            >
+                              <source src={video.videoUrl} type="video/mp4" />
+                              {video.captionsUrl && (
+                                <track
+                                  kind="captions"
+                                  src={video.captionsUrl}
+                                  srcLang={video.captionsLanguage || "en"}
+                                  label={video.captionsLanguage === "ar" ? "العربية" : "English"}
+                                  default
+                                />
+                              )}
+                              {isArabic ? "متصفحك لا يدعم تشغيل الفيديو." : "Your browser does not support video playback."}
+                            </video>
+                          </div>
+                        ))}
+                      </div>
+                    ) : null}
                     {project.demoAccess && (
                       <details className="mb-4 rounded-md border border-border">
                         <summary className="cursor-pointer px-4 py-3 font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
