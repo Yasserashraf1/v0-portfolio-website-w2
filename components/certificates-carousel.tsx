@@ -77,11 +77,11 @@ export function CertificatesCarousel() {
   }, [isHovered, nextSlide])
 
   return (
-    <div className="mt-16 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-700">
-      <div className="flex items-center justify-center gap-2 mb-8">
-        <Award className="w-6 h-6 text-primary" />
-        <h3 className="text-2xl font-bold text-center">Certifications & Training</h3>
-        <Award className="w-6 h-6 text-primary" />
+    <div className="animate-in fade-in slide-in-from-bottom-8 duration-1000">
+      <div className="flex items-center justify-center gap-3 mb-12">
+        <Award className="w-7 h-7 text-primary" aria-hidden="true" />
+        <h2 className="text-4xl font-bold text-center text-balance">Certifications & Training</h2>
+        <Award className="w-7 h-7 text-primary" aria-hidden="true" />
       </div>
 
       <div
