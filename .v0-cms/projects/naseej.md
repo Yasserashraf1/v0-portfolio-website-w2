@@ -16,4 +16,8 @@ image: /naseej-logo.png
 sourceUrl: https://github.com/naseej-egypt
 sourceLabel: Code
 playStoreUrl: https://play.google.com/store/apps/details?id=com.yasser.naseej
+videos:
+  - title: Naseej Demo
+    videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Naseej%20Demo-kNd3LNwvnUhhUDzA5VvbvROfxVWstG.mp4
+    duration: '3:00'
 ---
