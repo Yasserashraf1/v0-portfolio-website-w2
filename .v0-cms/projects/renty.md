@@ -14,4 +14,8 @@ image: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-d6dnqB7fyAr
 sourceUrl: https://github.com/renty0/renty
 sourceLabel: Code
 playStoreUrl: https://play.google.com/store/apps/details?id=com.yasser.renty
+videos:
+  - title: Renty App Demo
+    videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Renty-3SSp3ZqNJly1A8dqzm1IOoFWx96d89.mp4
+    duration: '1:06'
 ---
