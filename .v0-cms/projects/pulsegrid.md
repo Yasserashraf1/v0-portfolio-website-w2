@@ -11,7 +11,7 @@ tags:
   - AI
   - Analytics
   - Arabic/English
-position: 0
+position: 1
 descriptor: Flutter · Supabase · PostgreSQL · AI-Assisted Operations
 image: /images/pulsegrid-logo.png
 liveUrl: https://pulsegrid-26f18.web.app/
@@ -21,13 +21,19 @@ sourceLabel: Source Code
 videos:
   - title: Super Admin
     videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Adobe%20Express%20-%20Super%20Admin-yFPa3RvGC7hYqsjRkpddGVGD0Fi1iM.mp4
+    poster: /images/posters/pulsegrid-super-admin.jpg
     duration: '6:23'
+    orientation: horizontal
   - title: Admin
     videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Adobe%20Express%20-%20Admin-UTOflw0wHpr80WoQItcbtKqQpiorS4.mp4
+    poster: /images/posters/pulsegrid-admin.jpg
     duration: '2:42'
+    orientation: horizontal
   - title: Employee
     videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Adobe%20Express%20-%20employee-Bvta7IgKokSZ3L5iY0TA2MzkMjTKLJ.mp4
+    poster: /images/posters/pulsegrid-employee.jpg
     duration: '3:34'
+    orientation: horizontal
 demoAccess:
   notice: These credentials are intended for the public demo environment only. Demo accounts and data may be reset periodically. Please use these accounts for evaluation only and do not store personal or sensitive information in the demo workspace.
   accounts:
