@@ -11,7 +11,7 @@ tags:
   - AI
   - Analytics
   - Arabic/English
-position: 0
+position: 1
 descriptor: Flutter · Supabase · PostgreSQL · AI-Assisted Operations
 image: /images/pulsegrid-logo.png
 liveUrl: https://pulsegrid-26f18.web.app/

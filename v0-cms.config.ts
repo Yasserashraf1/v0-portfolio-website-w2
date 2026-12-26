@@ -8,6 +8,15 @@ export default defineConfig({
       schema: defaultSchema.extend({
         position: z.number().int().nonnegative(),
         descriptor: fields.textarea(),
+        featured: z.boolean().optional(),
+        subtitle: z.string().optional(),
+        role: z.string().optional(),
+        releaseStatus: z.string().optional(),
+        highlights: z.array(z.object({
+          title: z.string().min(1),
+          description: z.string().min(1),
+        })).optional(),
+        techHighlights: z.array(z.string().min(1)).optional(),
         sourceUrl: fields.url().optional(),
         sourceLabel: z.string().optional(),
         liveUrl: fields.url().optional(),
@@ -19,6 +28,7 @@ export default defineConfig({
           videoUrl: fields.url(),
           poster: fields.image().optional(),
           duration: z.string().optional(),
+          orientation: z.enum(["horizontal", "vertical"]).optional(),
           captionsUrl: fields.url().optional(),
           captionsLanguage: z.enum(["ar", "en"]).optional(),
         })).optional(),

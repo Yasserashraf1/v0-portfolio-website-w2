@@ -9,6 +9,7 @@ export type ProjectVideo = {
   videoUrl: string
   poster?: string
   duration?: string
+  orientation?: "horizontal" | "vertical"
   captionsUrl?: string
   captionsLanguage?: "ar" | "en"
 }
@@ -18,9 +19,10 @@ type ProjectVideoShowcaseProps = {
   videos: ProjectVideo[]
   fallbackPoster?: string
   isArabic: boolean
+  featured?: boolean
 }
 
-export function ProjectVideoShowcase({ projectTitle, videos, fallbackPoster, isArabic }: ProjectVideoShowcaseProps) {
+export function ProjectVideoShowcase({ projectTitle, videos, fallbackPoster, isArabic, featured = false }: ProjectVideoShowcaseProps) {
   const [activeIndex, setActiveIndex] = useState(0)
   const baseId = useId()
   const active = videos[activeIndex]
@@ -29,10 +31,10 @@ export function ProjectVideoShowcase({ projectTitle, videos, fallbackPoster, isA
 
   return (
     <div className="overflow-hidden rounded-xl border border-border bg-card">
-      <div className="flex items-center justify-between gap-3 border-b border-border px-4 py-3">
+      <div className={cn("flex items-center justify-between gap-3 border-b border-border", featured ? "px-5 py-4" : "px-4 py-3")}>
         <div className="flex min-w-0 items-center gap-2">
-          <PlayCircle className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-          <p className="truncate text-sm font-semibold">
+          <PlayCircle className={cn("shrink-0 text-primary", featured ? "h-5 w-5" : "h-4 w-4")} aria-hidden="true" />
+          <p className={cn("truncate font-semibold", featured ? "text-base" : "text-sm")}>
             {hasMultiple
               ? isArabic ? `${videos.length} عروض فيديو` : `${videos.length} video walkthroughs`
               : active.title}
@@ -63,7 +65,8 @@ export function ProjectVideoShowcase({ projectTitle, videos, fallbackPoster, isA
                 aria-controls={panelId}
                 onClick={() => setActiveIndex(index)}
                 className={cn(
-                  "flex-1 whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                  "flex-1 whitespace-nowrap rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                  featured ? "px-4 py-2 text-sm" : "px-3 py-1.5 text-sm",
                   selected ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground",
                 )}
               >
@@ -74,10 +77,20 @@ export function ProjectVideoShowcase({ projectTitle, videos, fallbackPoster, isA
         </div>
       )}
 
-      <div id={panelId} role={hasMultiple ? "tabpanel" : undefined} aria-labelledby={hasMultiple ? `${baseId}-tab-${activeIndex}` : undefined}>
+      <div
+        id={panelId}
+        role={hasMultiple ? "tabpanel" : undefined}
+        aria-labelledby={hasMultiple ? `${baseId}-tab-${activeIndex}` : undefined}
+        className={cn(active.orientation === "vertical" && "flex justify-center bg-media")}
+      >
         <video
           key={active.videoUrl}
-          className="aspect-video w-full bg-foreground object-contain"
+          className={cn(
+            "bg-media object-contain",
+            active.orientation === "vertical"
+              ? cn("aspect-[9/16] w-auto max-w-full", featured ? "h-[min(620px,64vh)]" : "h-[420px]")
+              : "aspect-video w-full",
+          )}
           controls
           playsInline
           preload="none"

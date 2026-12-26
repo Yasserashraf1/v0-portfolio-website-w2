@@ -9,6 +9,7 @@ import { ThemeToggle } from "@/components/theme-toggle"
 import { CertificatesCarousel } from "@/components/certificates-carousel"
 import { ProjectVideoShowcase } from "@/components/project-video-showcase"
 import { ProjectDescription } from "@/components/project-description"
+import { FeaturedProject } from "@/components/featured-project"
 import { useEffect, useState } from "react"
 
 export type PortfolioProject = {
@@ -18,6 +19,12 @@ export type PortfolioProject = {
   tags: string[]
   image?: string
   descriptor: string
+  featured?: boolean
+  subtitle?: string
+  role?: string
+  releaseStatus?: string
+  highlights?: { title: string; description: string }[]
+  techHighlights?: string[]
   sourceUrl?: string
   sourceLabel?: string
   liveUrl?: string
@@ -29,6 +36,7 @@ export type PortfolioProject = {
     videoUrl: string
     poster?: string
     duration?: string
+    orientation?: "horizontal" | "vertical"
     captionsUrl?: string
     captionsLanguage?: "ar" | "en"
   }[]
@@ -59,6 +67,9 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
 
     return () => observer.disconnect()
   }, [])
+
+  const featuredProject = projects.find((project) => project.featured)
+  const gridProjects = projects.filter((project) => project !== featuredProject)
 
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId)
@@ -318,7 +329,12 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
 
           </h2>
           <div className="grid gap-8 md:grid-cols-2">
-            {projects.map((project, index) => {
+            {featuredProject && (
+              <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 md:col-span-2">
+                <FeaturedProject project={featuredProject} isArabic={isArabic} />
+              </div>
+            )}
+            {gridProjects.map((project, index) => {
               const actions = [
                 ...(project.liveUrl ? [{ href: project.liveUrl, label: project.liveLabel || "Live Demo", icon: "external" as const }] : []),
                 ...(project.sourceUrl ? [{ href: project.sourceUrl, label: project.sourceLabel || "Source Code", icon: "github" as const }] : []),
