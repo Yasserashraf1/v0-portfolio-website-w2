@@ -7,6 +7,7 @@ import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download, MessageC
 import Image from "next/image"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { CertificatesCarousel } from "@/components/certificates-carousel"
+import { Recommendations } from "@/components/recommendations"
 import { FeaturedProject } from "@/components/featured-project"
 import { ProjectCard } from "@/components/project-card"
 import { useEffect, useState } from "react"
@@ -81,7 +82,7 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
   }
 
   const copy = isArabic ? {
-    about: "نبذة عني", skills: "المهارات", whyMe: "ما يميزني", projects: "المشاريع", experience: "الخبرة المهنية", contact: "تواصل معي",
+    about: "نبذة عني", skills: "المهارات", whyMe: "ما يميزني", projects: "المشاريع", experience: "الخبرة المهنية", recommendations: "التوصيات", contact: "تواصل معي",
     hero: "مهندس برمجيات ومطور تطبيقات Flutter | أبني تطبيقات منشورة على Google Play | أطور تطبيقات آمنة وقابلة للتوسع",
     getInTouch: "تواصل معي", downloadCv: "تحميل السيرة الذاتية", creativity: "حيث يلتقي الإبداع بالبرمجة",
     aboutTitle: "نبذة عني", experienceTitle: "الخبرة المهنية", skillsTitle: "المهارات التقنية", projectsTitle: "المشاريع المميزة", contactTitle: "تواصل معي",
@@ -89,7 +90,7 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
     name: "ياسر أشرف", shipped: "تطبيقات منشورة", years: "سنوات من الخبرة العملية", screens: "شاشة في تطبيقات الهاتف", cgpa: "المعدل التراكمي الجامعي", googlePlay: "Google Play", code: "الكود", playStore: "متجر Google Play", builtWith: "بُني باستخدام Next.js وTailwind CSS",
     setsApart: "ما يميزني", setsApartIntro: "اكتشف مزيج المهارات والخبرات الذي يساعدني على بناء حلول مناسبة لاحتياجات مشروعك.", mobileData: "تطبيقات الهاتف وعلوم البيانات", mobileDataText: "خبرتي في تطوير تطبيقات الهاتف، مع أساس قوي في علوم البيانات، تساعدني على بناء تطبيقات موثوقة وسهلة الصيانة وفهم مشكلات المنتجات بوضوح.", training: "تدريب عملي", trainingText: "ساعدني التدريب في مؤسسات MCIT وITI وNTI على فهم معايير الصناعة وأفضل ممارسات تطوير البرمجيات.", teamwork: "العمل الجماعي", teamworkText: "أمتلك خبرة في العمل ضمن فرق، مع تواصل واضح وقدرة على التعاون في المشاريع المعقدة.", learning: "التعلم المستمر", learningText: "أتابع التقنيات والاتجاهات الحديثة باستمرار لأستخدم حلولاً عصرية وفعالة.", problemSolving: "حل المشكلات", problemSolvingText: "أجمع بين التفكير التحليلي والتنفيذ العملي للتعامل مع التحديات المعقدة وتقديم حلول مفيدة.", endToEnd: "التطوير من البداية للنهاية", endToEndText: "من الفكرة إلى نشر التطبيق، أتابع دورة التطوير كاملة مع الاهتمام بالجودة والأداء.",
   } : {
-    about: "About", skills: "Skills", whyMe: "Why Me", projects: "Projects", experience: "Experience", contact: "Contact",
+    about: "About", skills: "Skills", whyMe: "Why Me", projects: "Projects", experience: "Experience", recommendations: "Recommendations", contact: "Contact",
     hero: "Software Engineer & Flutter Developer | Shipping production apps to Google Play | Building secure, scalable applications",
     getInTouch: "Get In Touch", downloadCv: "Download CV", creativity: "Where Creativity Meets Code",
     aboutTitle: "About Me", experienceTitle: "Professional Experience", skillsTitle: "Technical Skills", projectsTitle: "Featured Projects", contactTitle: "Get In Touch",
@@ -140,6 +141,12 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
                   {copy.whyMe}
                 </button>
                 <button
+                  onClick={() => scrollToSection("recommendations")}
+                  className="hidden lg:block text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
+                >
+                  {copy.recommendations}
+                </button>
+                <button
                   onClick={() => scrollToSection("contact")}
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer hover:scale-105 transform duration-200"
                 >
@@ -160,11 +167,12 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
           <div className="mb-8">
             <div className="relative inline-block">
               <Image
-                src="/images/photo-2025-09-04-23-11-36.jpeg"
-                alt={copy.name}
-                width={200}
-                height={200}
-                className="rounded-full mx-auto mb-6 border-4 border-primary/20 shadow-lg animate-in fade-in zoom-in-50 duration-1000"
+                src="/images/yasser-ashraf-portrait.jpg"
+                alt={`${copy.name} portrait`}
+                width={224}
+                height={224}
+                priority
+                className="mx-auto mb-6 h-44 w-44 sm:h-56 sm:w-56 rounded-full object-cover object-[center_18%] border-4 border-primary/20 shadow-lg animate-in fade-in zoom-in-50 duration-1000"
               />
               <div className="absolute -bottom-5 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full border-2 border-border bg-background px-6 py-3 text-base font-semibold text-foreground shadow-md sm:px-7 sm:py-3.5 sm:text-lg">
                 <Glasses className="h-5 w-5 text-[#24104f]" strokeWidth={2.5} fill="#6d43b5" aria-hidden="true" />
@@ -661,8 +669,13 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
         </div>
       </section>
 
+      {/* Recommendations Section */}
+      <section id="recommendations" className="py-20 px-4 bg-muted/30">
+        <Recommendations isArabic={isArabic} />
+      </section>
+
       {/* Contact Section */}
-      <section id="contact" className="py-20 px-4 bg-muted/30">
+      <section id="contact" className="py-20 px-4">
         <div className="container mx-auto">
           <h2 className="text-4xl font-bold text-center mb-12 scroll-reveal">
             Let&apos;s Connect
