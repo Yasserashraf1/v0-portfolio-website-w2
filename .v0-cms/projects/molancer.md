@@ -45,10 +45,10 @@ techHighlights:
   - Arabic / English localization with full RTL and LTR support.
 videos:
   - title: Brand Promo
-    videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/molancer_brand_promo_vo_and_music-WGaKKFtf24uu7wJ0radzBE5o0FhOEq.mp4
+    videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/molancer_brand_promo_playstore_16x9-SLUKm57vo9VDQguYmP4ugC0OakGV47.mp4
     poster: /images/posters/molancer-brand-promo.jpg
     duration: '0:37'
-    orientation: vertical
+    orientation: horizontal
   - title: App Intro
     videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/MoLancer_Intro_1080x1920-dLx2y9qRhe5jAdUGeRJxuuzrfobBcJ.mp4
     poster: /images/posters/molancer-app-intro.jpg
