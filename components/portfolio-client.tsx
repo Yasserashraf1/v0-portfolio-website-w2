@@ -7,9 +7,8 @@ import { Mail, Phone, MapPin, Github, Linkedin, ExternalLink, Download, MessageC
 import Image from "next/image"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { CertificatesCarousel } from "@/components/certificates-carousel"
-import { ProjectVideoShowcase } from "@/components/project-video-showcase"
-import { ProjectDescription } from "@/components/project-description"
 import { FeaturedProject } from "@/components/featured-project"
+import { ProjectCard } from "@/components/project-card"
 import { useEffect, useState } from "react"
 
 export type PortfolioProject = {
@@ -328,94 +327,21 @@ export default function Portfolio({ projects }: { projects: PortfolioProject[] }
               {copy.projectsTitle}
 
           </h2>
-          <div className="grid gap-8 md:grid-cols-2">
+          <div className="grid gap-6 md:grid-cols-2 lg:gap-8">
             {featuredProject && (
               <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 md:col-span-2">
                 <FeaturedProject project={featuredProject} isArabic={isArabic} />
               </div>
             )}
-            {gridProjects.map((project, index) => {
-              const actions = [
-                ...(project.liveUrl ? [{ href: project.liveUrl, label: project.liveLabel || "Live Demo", icon: "external" as const }] : []),
-                ...(project.sourceUrl ? [{ href: project.sourceUrl, label: project.sourceLabel || "Source Code", icon: "github" as const }] : []),
-                ...(project.playStoreUrl ? [{ href: project.playStoreUrl, label: copy.playStore, icon: "external" as const }] : []),
-                ...(project.previewUrl ? [{ href: project.previewUrl, label: "Preview & Download", icon: "external" as const }] : []),
-              ]
-
-              return (
-                <Card key={project.slug} className="group flex h-full flex-col animate-in fade-in slide-in-from-bottom-4 transition-all duration-500 hover:-translate-y-2 hover:shadow-xl" style={{ animationDelay: `${index * 100}ms` }}>
-                  <CardHeader>
-                    <div className="flex items-start justify-between gap-4">
-                      <div className="min-w-0">
-                        <CardTitle className="mb-2 text-xl">{project.title}</CardTitle>
-                        <CardDescription>{project.descriptor}</CardDescription>
-                      </div>
-                      {project.image ? (
-                        <img src={project.image} alt={`${project.title} project`} width={60} height={60} className="h-[60px] w-[60px] shrink-0 rounded-lg object-cover" />
-                      ) : (
-                        <div aria-hidden="true" className="h-[60px] w-[60px] shrink-0 rounded-lg border border-border bg-muted/40" />
-                      )}
-                    </div>
-                  </CardHeader>
-                  <CardContent className="flex flex-1 flex-col gap-4">
-                    {project.videos?.length ? (
-                      <ProjectVideoShowcase
-                        projectTitle={project.title}
-                        videos={project.videos}
-                        fallbackPoster={project.image}
-                        isArabic={isArabic}
-                      />
-                    ) : null}
-                    <ProjectDescription text={project.description} isArabic={isArabic} />
-                    {project.demoAccess && (
-                      <details className="rounded-md border border-border">
-                        <summary className="cursor-pointer px-4 py-3 font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-                          Demo Access
-                        </summary>
-                        <div className="border-t border-border px-4 py-3">
-                          <p className="mb-3 text-sm leading-relaxed text-muted-foreground">{project.demoAccess.notice}</p>
-                          <div className="overflow-x-auto">
-                            <table className="w-full min-w-[620px] text-left text-sm">
-                              <thead>
-                                <tr className="border-b border-border text-muted-foreground">
-                                  <th scope="col" className="px-2 py-2 font-medium">Role</th>
-                                  <th scope="col" className="px-2 py-2 font-medium">Email</th>
-                                  <th scope="col" className="px-2 py-2 font-medium">Password</th>
-                                  <th scope="col" className="px-2 py-2 font-medium">Access scope</th>
-                                </tr>
-                              </thead>
-                              <tbody>
-                                {project.demoAccess.accounts.map((account) => (
-                                  <tr key={account.email} className="border-b border-border last:border-0">
-                                    <td className="px-2 py-2 align-top">{account.role}</td>
-                                    <td className="px-2 py-2 align-top">{account.email}</td>
-                                    <td className="px-2 py-2 align-top"><code>{account.password}</code></td>
-                                    <td className="px-2 py-2 align-top">{account.accessScope}</td>
-                                  </tr>
-                                ))}
-                              </tbody>
-                            </table>
-                          </div>
-                        </div>
-                      </details>
-                    )}
-                    <div className="mt-auto flex flex-wrap gap-2 pt-2">
-                      {project.tags.map((tag) => <Badge key={tag}>{tag}</Badge>)}
-                    </div>
-                    <div className="flex flex-wrap gap-2">
-                      {actions.map((action) => (
-                        <Button key={action.href} size="sm" variant="outline" asChild>
-                          <a href={action.href} target="_blank" rel="noopener noreferrer">
-                            {action.icon === "github" ? <Github className="mr-2 h-4 w-4" /> : <ExternalLink className="mr-2 h-4 w-4" />}
-                            {action.label}
-                          </a>
-                        </Button>
-                      ))}
-                    </div>
-                  </CardContent>
-                </Card>
-              )
-            })}
+            {gridProjects.map((project, index) => (
+              <div
+                key={project.slug}
+                className="animate-in fade-in slide-in-from-bottom-4 duration-500"
+                style={{ animationDelay: `${index * 100}ms` }}
+              >
+                <ProjectCard project={project} isArabic={isArabic} />
+              </div>
+            ))}
           </div>
         </div>
       </section>

@@ -2,7 +2,7 @@
 title: Renty – Sports Equipment Rental Platform
 description: Production-ready peer-to-peer rental platform built across 30+ responsive screens. Includes secure startup root and jailbreak detection, Android screenshot prevention with FLAG_SECURE, real-time chat, audio messaging, and WebSocket-powered communication.
 date: '2026-12-13'
-status: published
+status: draft
 tags:
   - Flutter
   - BLoC/Cubit

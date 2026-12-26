@@ -19,8 +19,12 @@ playStoreUrl: https://play.google.com/store/apps/details?id=com.yasser.naseej
 videos:
   - title: Customer App Demo
     videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Naseej%20Demo-kNd3LNwvnUhhUDzA5VvbvROfxVWstG.mp4
+    poster: /images/posters/naseej-customer.jpg
     duration: '3:00'
+    orientation: vertical
   - title: Admin App Demo
     videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Adobe%20Express%20-%20Naseej%20Admin-D6f65LivVwlr4NrXsi1niW2worU3KT.mp4
+    poster: /images/posters/naseej-admin.jpg
     duration: '2:33'
+    orientation: vertical
 ---

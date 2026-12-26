@@ -1,6 +1,6 @@
 "use client"
 
-import { useId, useState } from "react"
+import { useId, useRef, useState, type KeyboardEvent } from "react"
 import { PlayCircle } from "lucide-react"
 import { cn } from "@/lib/utils"
 
@@ -24,10 +24,37 @@ type ProjectVideoShowcaseProps = {
 
 export function ProjectVideoShowcase({ projectTitle, videos, fallbackPoster, isArabic, featured = false }: ProjectVideoShowcaseProps) {
   const [activeIndex, setActiveIndex] = useState(0)
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
   const baseId = useId()
-  const active = videos[activeIndex]
+  const active = videos[Math.min(activeIndex, videos.length - 1)]
   const hasMultiple = videos.length > 1
   const panelId = `${baseId}-panel`
+
+  if (!active) return null
+
+  const focusTab = (index: number) => {
+    const next = (index + videos.length) % videos.length
+    setActiveIndex(next)
+    tabRefs.current[next]?.focus()
+  }
+
+  const handleTabKeyDown = (event: KeyboardEvent<HTMLButtonElement>, index: number) => {
+    if (event.key === "ArrowRight") {
+      event.preventDefault()
+      focusTab(index + 1)
+    } else if (event.key === "ArrowLeft") {
+      event.preventDefault()
+      focusTab(index - 1)
+    } else if (event.key === "Home") {
+      event.preventDefault()
+      focusTab(0)
+    } else if (event.key === "End") {
+      event.preventDefault()
+      focusTab(videos.length - 1)
+    }
+  }
+
+  const isVertical = active.orientation === "vertical"
 
   return (
     <div className="overflow-hidden rounded-xl border border-border bg-card">
@@ -58,12 +85,17 @@ export function ProjectVideoShowcase({ projectTitle, videos, fallbackPoster, isA
             return (
               <button
                 key={video.videoUrl}
+                ref={(element) => {
+                  tabRefs.current[index] = element
+                }}
                 id={`${baseId}-tab-${index}`}
                 type="button"
                 role="tab"
                 aria-selected={selected}
                 aria-controls={panelId}
+                tabIndex={selected ? 0 : -1}
                 onClick={() => setActiveIndex(index)}
+                onKeyDown={(event) => handleTabKeyDown(event, index)}
                 className={cn(
                   "flex-1 whitespace-nowrap rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                   featured ? "px-4 py-2 text-sm" : "px-3 py-1.5 text-sm",
@@ -81,14 +113,14 @@ export function ProjectVideoShowcase({ projectTitle, videos, fallbackPoster, isA
         id={panelId}
         role={hasMultiple ? "tabpanel" : undefined}
         aria-labelledby={hasMultiple ? `${baseId}-tab-${activeIndex}` : undefined}
-        className={cn(active.orientation === "vertical" && "flex justify-center bg-media")}
+        className={cn(isVertical && "flex justify-center bg-media")}
       >
         <video
           key={active.videoUrl}
           className={cn(
             "bg-media object-contain",
-            active.orientation === "vertical"
-              ? cn("aspect-[9/16] w-auto max-w-full", featured ? "h-[min(620px,64vh)]" : "h-[420px]")
+            isVertical
+              ? cn("aspect-[9/16] w-auto max-w-full", featured ? "h-[min(640px,70vh)]" : "h-[min(520px,58vh)]")
               : "aspect-video w-full",
           )}
           controls

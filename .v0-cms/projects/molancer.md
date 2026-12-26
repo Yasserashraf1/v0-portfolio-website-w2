@@ -44,16 +44,19 @@ techHighlights:
   - Firebase Cloud Messaging and Crashlytics integration.
   - Arabic / English localization with full RTL and LTR support.
 videos:
-  - title: Tech Showcase
-    videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/molancer_linkedin_tech_showcase_16x9-2JVowe8mf9ySiokpfwVD9hktsKSLbe.mp4
-    duration: '1:55'
-    orientation: horizontal
   - title: Brand Promo
     videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/molancer_brand_promo_vo_and_music-WGaKKFtf24uu7wJ0radzBE5o0FhOEq.mp4
+    poster: /images/posters/molancer-brand-promo.jpg
     duration: '0:37'
     orientation: vertical
   - title: App Intro
     videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/MoLancer_Intro_1080x1920-dLx2y9qRhe5jAdUGeRJxuuzrfobBcJ.mp4
+    poster: /images/posters/molancer-app-intro.jpg
     duration: '0:50'
     orientation: vertical
+  - title: Tech Showcase
+    videoUrl: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/molancer_linkedin_tech_showcase_16x9-2JVowe8mf9ySiokpfwVD9hktsKSLbe.mp4
+    poster: /images/posters/molancer-tech-showcase.jpg
+    duration: '1:55'
+    orientation: horizontal
 ---
