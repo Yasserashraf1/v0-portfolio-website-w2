@@ -21,6 +21,9 @@ tags:
 position: 0
 descriptor: Flutter · Riverpod · Supabase | Founder & Software Engineer
 image: /images/molancer-logo.png
+liveUrl: https://appforyou.store/MoLancer
+liveLabel: Visit MoLancer website
+playStoreUrl: https://play.google.com/store/apps/details?id=com.freelancefinanceos.freelance_finance_os&hl=en_US
 highlights:
   - title: Client Payment Rooms
     description: Shareable web rooms with automatically updated invoices, payment status, and due dates — clients never install the app or create an account.
