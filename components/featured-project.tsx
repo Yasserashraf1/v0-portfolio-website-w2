@@ -1,10 +1,11 @@
 "use client"
 
 import { Badge } from "@/components/ui/badge"
+import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { ProjectVideoShowcase } from "@/components/project-video-showcase"
 import type { PortfolioProject } from "@/components/portfolio-client"
-import { Check, Sparkles, User } from "lucide-react"
+import { ArrowUpRight, Check, Globe2, Smartphone, Sparkles, User } from "lucide-react"
 
 type FeaturedProjectProps = {
   project: PortfolioProject
@@ -18,12 +19,16 @@ export function FeaturedProject({ project, isArabic }: FeaturedProjectProps) {
         features: "أهم المميزات",
         tech: "أبرز النقاط التقنية",
         stack: "التقنيات المستخدمة",
+        visitWebsite: "زيارة الموقع",
+        getApp: "Google Play",
       }
     : {
         flagship: "Flagship Project",
         features: "Key Features",
         tech: "Technical Highlights",
         stack: "Tech Stack",
+        visitWebsite: "Visit website",
+        getApp: "Google Play",
       }
 
   return (
@@ -71,6 +76,29 @@ export function FeaturedProject({ project, isArabic }: FeaturedProjectProps) {
 
         {project.description && (
           <p className="mt-5 max-w-4xl leading-relaxed text-muted-foreground text-pretty">{project.description}</p>
+        )}
+
+        {(project.playStoreUrl || project.liveUrl) && (
+          <div className="mt-7 flex flex-wrap gap-3">
+            {project.playStoreUrl && (
+              <Button size="lg" className="h-12 rounded-full px-6" asChild>
+                <a href={project.playStoreUrl} target="_blank" rel="noopener noreferrer">
+                  <Smartphone data-icon="inline-start" aria-hidden="true" />
+                  {copy.getApp}
+                  <ArrowUpRight data-icon="inline-end" aria-hidden="true" />
+                </a>
+              </Button>
+            )}
+            {project.liveUrl && (
+              <Button size="lg" variant="outline" className="h-12 rounded-full px-6" asChild>
+                <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                  <Globe2 data-icon="inline-start" aria-hidden="true" />
+                  {copy.visitWebsite}
+                  <ArrowUpRight data-icon="inline-end" aria-hidden="true" />
+                </a>
+              </Button>
+            )}
+          </div>
         )}
       </div>
 
